@@ -1,10 +1,10 @@
----
++++
 title = "录操作视频，到底用啥？"
 date = 2026-12-19T22:39:17+08:00
 tags = ["操作","视频"]
 categories = ["work"]
 draft = false
----
++++
 
 ![录操作视频，到底用啥？](/images/2026/12/recording-how-to-videos.webp)
 

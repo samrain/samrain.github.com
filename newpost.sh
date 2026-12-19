@@ -156,13 +156,13 @@ done
 
 # ---------- 5. 生成 Markdown 骨架 ----------
 {
-  printf -- '---\n'
+  printf -- '+++\n'
   printf 'title = ""\n'
   printf 'date = %s\n' "$NOW"
   printf 'tags = []\n'
   printf 'categories = ["%s"]\n' "$CATEGORY"
   printf 'draft = false\n'
-  printf -- '---\n\n'
+  printf -- '+++\n\n'
   for line in "${MD_IMG_LINES[@]}"; do
     printf '%s\n\n' "$line"
   done
@@ -211,7 +211,7 @@ fi
 check="$(python3 - "$MD_PATH" <<'PY'
 import re, sys
 text = open(sys.argv[1], encoding="utf-8").read()
-m = re.match(r"^---\n(.*?)\n---\n?(.*)$", text, re.S)
+m = re.match(r"^\+\+\+\n(.*?)\n\+\+\+\n?(.*)$", text, re.S)
 if not m:
     print("BAD 没有找到 front matter"); raise SystemExit
 fm, body = m.group(1), m.group(2)
