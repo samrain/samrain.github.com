@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>寺庙 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E5%AF%BA%E5%BA%99/</link>
-    <description>Recent content in 寺庙 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Thu, 25 Apr 2024 20:33:24 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E5%AF%BA%E5%BA%99/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>新昌山野三日行</title>
-      <link>https://www.samrainhan.com/posts/2024-04-25-three-day-hiking-in-xinchang-wilderness/</link>
-      <pubDate>Thu, 25 Apr 2024 20:33:24 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-04-25-three-day-hiking-in-xinchang-wilderness/</guid>
-      <description>&lt;h1 id=&#34;day-1&#34;&gt;Day 1&lt;/h1&gt;&#xA;&lt;p&gt;日期：2024年04月30日 星期二&lt;/p&gt;&#xA;&lt;p&gt;交通：上海 🚐 嵊州（230公里，3小时）&lt;/p&gt;&#xA;&lt;p&gt;住宿：嵊州开元名都大酒店&lt;/p&gt;&#xA;&lt;p&gt;景点：越剧博物馆、城隍庙、王羲之故居&lt;/p&gt;&#xA;&lt;h1 id=&#34;day-2&#34;&gt;Day 2&lt;/h1&gt;&#xA;&lt;p&gt;日期：2024年05月01日 星期三&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>寺庙 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E5%AF%BA%E5%BA%99/</link>
+		<description>Recent content in 寺庙 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 25 Apr 2024 20:33:24 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E5%AF%BA%E5%BA%99/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>新昌山野三日行</title>
+				<link>https://www.samrainhan.com/posts/2024-04-25-three-day-hiking-in-xinchang-wilderness/</link>
+				<pubDate>Thu, 25 Apr 2024 20:33:24 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-04-25-three-day-hiking-in-xinchang-wilderness/</guid>
+				<description>&lt;h1 id=&#34;day-1&#34;&gt;Day 1&lt;/h1&gt;&#xA;&lt;p&gt;日期：2024年04月30日 星期二&lt;/p&gt;&#xA;&lt;p&gt;交通：上海 🚐 嵊州（230公里，3小时）&lt;/p&gt;&#xA;&lt;p&gt;住宿：嵊州开元名都大酒店&lt;/p&gt;&#xA;&lt;p&gt;景点：越剧博物馆、城隍庙、王羲之故居&lt;/p&gt;&#xA;&lt;h1 id=&#34;day-2&#34;&gt;Day 2&lt;/h1&gt;&#xA;&lt;p&gt;日期：2024年05月01日 星期三&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

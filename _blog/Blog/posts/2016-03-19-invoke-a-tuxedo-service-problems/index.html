@@ -13,24 +13,25 @@ at Interface.Tuxedo.LogWirter.LogInfoEvent(String message)
 at Interface.Tuxedo.TuxedoHelper.GetConfig()
 at Interface.Tuxedo.TuxedoHelper.GetTuxedoConfig()
 at Interface.Tuxedo.TuxedoHelper..cctor()
-&mdash; End of inner exception stack trace &mdash;" />
+&mdash; End of inner exception stack trace &mdash;
+" />
 	<meta property="og:image" content=""/>
 	<meta property="og:url" content="https://www.samrainhan.com/posts/2016-03-19-invoke-a-tuxedo-service-problems/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="解决调用Tuxedo服务问题">
-  <meta property="og:description" content="解决调用Tuxedo服务问题 用C#开发了一个服务发布到IIS中，其中有调用Tuxedo服务时报错：
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="解决调用Tuxedo服务问题">
+	<meta property="og:description" content="解决调用Tuxedo服务问题 用C#开发了一个服务发布到IIS中，其中有调用Tuxedo服务时报错：
 System.ApplicationException: System.TypeInitializationException: The type initializer for ‘Interface.Tuxedo.TuxedoHelper’ threw an exception. —&gt; System.Security.SecurityException: The source was not found, but some or all event logs could not be searched. Inaccessible logs: Security. at System.Diagnostics.EventLog.FindSourceRegistration(String source, String machineName, Boolean readOnly, Boolean wantToCreate) at System.Diagnostics.EventLog.SourceExists(String source, String machineName, Boolean wantToCreate) at System.Diagnostics.EventLog.SourceExists(String source) at Interface.Tuxedo.LogWirter.LogInfoEvent(String message) at Interface.Tuxedo.TuxedoHelper.GetConfig() at Interface.Tuxedo.TuxedoHelper.GetTuxedoConfig() at Interface.Tuxedo.TuxedoHelper..cctor() — End of inner exception stack trace —">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2016-03-19T00:00:00+00:00">
-    <meta property="article:modified_time" content="2016-03-19T00:00:00+00:00">
-    <meta property="article:tag" content="Windows">
-    <meta property="article:tag" content="Tuxedo">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2016-03-19T00:00:00+00:00">
+		<meta property="article:modified_time" content="2016-03-19T00:00:00+00:00">
+		<meta property="article:tag" content="Windows">
+		<meta property="article:tag" content="Tuxedo">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="解决调用Tuxedo服务问题">
-  <meta name="twitter:description" content="解决调用Tuxedo服务问题 用C#开发了一个服务发布到IIS中，其中有调用Tuxedo服务时报错：
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="解决调用Tuxedo服务问题">
+	<meta name="twitter:description" content="解决调用Tuxedo服务问题 用C#开发了一个服务发布到IIS中，其中有调用Tuxedo服务时报错：
 System.ApplicationException: System.TypeInitializationException: The type initializer for ‘Interface.Tuxedo.TuxedoHelper’ threw an exception. —&gt; System.Security.SecurityException: The source was not found, but some or all event logs could not be searched. Inaccessible logs: Security. at System.Diagnostics.EventLog.FindSourceRegistration(String source, String machineName, Boolean readOnly, Boolean wantToCreate) at System.Diagnostics.EventLog.SourceExists(String source, String machineName, Boolean wantToCreate) at System.Diagnostics.EventLog.SourceExists(String source) at Interface.Tuxedo.LogWirter.LogInfoEvent(String message) at Interface.Tuxedo.TuxedoHelper.GetConfig() at Interface.Tuxedo.TuxedoHelper.GetTuxedoConfig() at Interface.Tuxedo.TuxedoHelper..cctor() — End of inner exception stack trace —">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
@@ -91,7 +92,8 @@ at Interface.Tuxedo.LogWirter.LogInfoEvent(String message)
 at Interface.Tuxedo.TuxedoHelper.GetConfig()
 at Interface.Tuxedo.TuxedoHelper.GetTuxedoConfig()
 at Interface.Tuxedo.TuxedoHelper..cctor()
-&mdash; End of inner exception stack trace &mdash;</p></blockquote>
+&mdash; End of inner exception stack trace &mdash;</p>
+</blockquote>
 <p>解决办法：</p>
 <p>用 管理员账户安装Tuxedo服务 测试失败</p>
 <p>在注册表编辑器中给eventlog添加用户<code>network service</code>读权限,测试失败</p>
@@ -129,7 +131,7 @@ at Interface.Tuxedo.TuxedoHelper..cctor()
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

@@ -1,47 +1,52 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>AI on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/ai/</link>
-    <description>Recent content in AI on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Sat, 07 Dec 2024 22:59:38 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/ai/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>PAAS趋势</title>
-      <link>https://www.samrainhan.com/posts/2024-12-07-trends-of-paas/</link>
-      <pubDate>Sat, 07 Dec 2024 22:59:38 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-12-07-trends-of-paas/</guid>
-      <description>&lt;p&gt;从钉钉、企微和飞书看到的趋势：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;从工具转变为PAAS平台&lt;/li&gt;&#xA;&lt;li&gt;把自己做小&lt;/li&gt;&#xA;&lt;li&gt;三者都在积极拓展生态伙伴，通过开放平台吸引更多的开发者和服务商，为企业提供更全面的解决方案。&lt;/li&gt;&#xA;&lt;li&gt;注重与 SaaS 应用的融合联动，打通不同系统和应用，提升企业数字化转型的效率。&lt;/li&gt;&#xA;&lt;li&gt;都在探索业务侧的增长空间，通过推出新的产品和服务，满足企业更深层次的需求。&lt;/li&gt;&#xA;&lt;li&gt;AI 技术成为重要的发展方向，利用大模型等技术提升产品的智能化水平，为企业带来更多的价值。&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>使用WPS协作来制作我的GTD工具链</title>
-      <link>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</link>
-      <pubDate>Fri, 15 Nov 2024 21:38:06 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</guid>
-      <description>&lt;h1 id=&#34;使用协作来制作我的gtd工具链&#34;&gt;使用协作来制作我的&lt;a href=&#34;https://baike.baidu.com/item/GTD/7384910&#34;&gt;GTD&lt;/a&gt;工具链：&lt;/h1&gt;&#xA;&lt;h2 id=&#34;1-创建只有我一个人的群然后给它重命名一个好听的名字比如我的叫我的一个人舞台然后再设计一个群logo我是用文字框图里面就一个字我&#34;&gt;1 创建只有我一个人的群，然后给它重命名一个好听的名字（比如我的叫“我的一个人舞台”），然后再设计一个群Logo（我是用文字框图，里面就一个字“我”）。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2-每天在协作里有发给我的任务如果发现不能在2分钟内完成的那么就转发给这个群等待我有空的时候再回到这个群里寻找未完成的任务去做任务完成后就点击撤回&#34;&gt;2 每天在协作里有发给我的任务，如果发现不能在2分钟内完成的，那么就转发给这个群。等待我有空的时候再回到这个群里，寻找未完成的任务去做。任务完成后，就点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3-如果我有自己想要做的任务或者我有一些突然的感悟都可以直接发到这个群里等有空的时候完成任务或者把感悟换个地方发表然后点击撤回&#34;&gt;3 如果我有自己想要做的任务，或者我有一些突然的感悟，都可以直接发到这个群里，等有空的时候完成任务或者把感悟换个地方发表，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4-如果有什么文件或url内容还没来得及看都可以发给这个群等有空的时候去看然后点击撤回&#34;&gt;4 如果有什么文件或URL内容还没来得及看，都可以发给这个群，等有空的时候去看，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;5-微信上收到办公类文件比如docx-pdf-xlsx-pptx我一般都会选择用其他应用打开然后选择wps协作再选择我的群这样这个文件就收进来不会丢了&#34;&gt;5 微信上收到办公类文件（比如docx, pdf, xlsx, pptx），我一般都会选择“用其他应用打开”，然后选择【WPS协作】，再选择我的群。这样这个文件就收进来不会丢了。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6-在云文档上新建了一个团队文档并给它重命名为我的幕僚然后把我认为重要的文件都复制进去然后在团队文档的设置中打开开关ai服务-团队文档智能问答&#34;&gt;6 在云文档上新建了一个团队文档，并给它重命名为“我的幕僚”。然后把我认为重要的文件都复制进去。然后在团队文档的设置中，打开开关“AI服务-团队文档智能问答”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;7-在协作里点智慧助理点击按钮创建在界面上输入名称描述并用ai生成头像点击下一步在界面上知识这块上点击在弹出框里选中刚刚新建的团队文档然后点击按钮确定关闭弹出框最后点击右上角的按钮完成创建在弹出框中点击同时上架&#34;&gt;7 在协作里点“智慧助理”，点击按钮“创建”，在界面上输入名称、描述，并用AI生成头像，点击“下一步”，在界面上【知识】这块上点击“+”，在弹出框里选中刚刚新建的团队文档，然后点击按钮“确定”关闭弹出框，最后点击右上角的按钮“完成创建”。在弹出框中点击“同时上架”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;8-在协作里选中我自建的群点右上角弹出群设置在其中点击群机器人在弹出框中点击添加机器人然后在弹出框中选中刚刚创建和上架的机器人系统提示添加成功&#34;&gt;8 在协作里，选中我自建的群，点右上角“&amp;hellip;”，弹出群设置。在其中点击【群机器人】，在弹出框中点击“添加机器人”，然后在弹出框中选中刚刚创建和上架的机器人，系统提示添加成功。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;9-在协作里使用机器人来和它交流即可&#34;&gt;9 在协作里，使用“@机器人”来和它交流即可。&lt;/h2&gt;</description>
-    </item>
-    <item>
-      <title>构建十个智能场景满足多样教学需求</title>
-      <link>https://www.samrainhan.com/posts/2024-08-08-build-ten-intelligent-scenarios-to-meet-diverse-teaching-needs/</link>
-      <pubDate>Thu, 08 Aug 2024 09:30:01 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-08-08-build-ten-intelligent-scenarios-to-meet-diverse-teaching-needs/</guid>
-      <description>&lt;p&gt;构建十个智能场景满足多样教学需求：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;24H智能学伴&lt;/li&gt;&#xA;&lt;li&gt;备课辅助&lt;/li&gt;&#xA;&lt;li&gt;教学管理&lt;/li&gt;&#xA;&lt;li&gt;数字人与国际化&lt;/li&gt;&#xA;&lt;li&gt;智能体协作&lt;/li&gt;&#xA;&lt;li&gt;知识图谱&lt;/li&gt;&#xA;&lt;li&gt;课堂授课帮手&lt;/li&gt;&#xA;&lt;li&gt;资源检索与推荐&lt;/li&gt;&#xA;&lt;li&gt;题库建设&lt;/li&gt;&#xA;&lt;li&gt;智能批改&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>企业AIGC实践案例小结</title>
-      <link>https://www.samrainhan.com/posts/2024-05-07-summary-of-enterprise-aigc-practice-cases/</link>
-      <pubDate>Tue, 07 May 2024 23:32:28 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-05-07-summary-of-enterprise-aigc-practice-cases/</guid>
-      <description>&lt;h1 id=&#34;内容生成39&#34;&gt;内容生成(39)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;结构化信息归纳总结&lt;/li&gt;&#xA;&lt;li&gt;文案、科研项目书生成&lt;/li&gt;&#xA;&lt;li&gt;宣传内容、广告等生成&lt;/li&gt;&#xA;&lt;li&gt;根据产品生成卖点介绍&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;办公辅助36&#34;&gt;办公辅助(36)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;会议纪要 、邮件编写&lt;/li&gt;&#xA;&lt;li&gt;合同管理、合同编写&lt;/li&gt;&#xA;&lt;li&gt;翻译、PPT制作等&lt;/li&gt;&#xA;&lt;li&gt;简历筛选、数据分析等&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;研发辅助-32&#34;&gt;研发辅助 ](32)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;测试场景编写&lt;/li&gt;&#xA;&lt;li&gt;程序故障诊断&lt;/li&gt;&#xA;&lt;li&gt;代码生成、Code Review&lt;/li&gt;&#xA;&lt;li&gt;技术选型、技术评审&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;美术设计32&#34;&gt;美术设计(32)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;3D模型设计&lt;/li&gt;&#xA;&lt;li&gt;批量产品图片处理&lt;/li&gt;&#xA;&lt;li&gt;线稿图生图、概念图设计&lt;/li&gt;&#xA;&lt;li&gt;图纸、海报等图片设计&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;客户交互31&#34;&gt;客户交互(31)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;企业大脑+知识库&lt;/li&gt;&#xA;&lt;li&gt;智能客服+智能工单&lt;/li&gt;&#xA;&lt;li&gt;智能营销获客机器人&lt;/li&gt;&#xA;&lt;li&gt;内部自动回复机器人&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;产品升级13&#34;&gt;产品升级(13)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;产线自动分拣&lt;/li&gt;&#xA;&lt;li&gt;产品增加AI插件&lt;/li&gt;&#xA;&lt;li&gt;LLM底层， 增加自有模型&lt;/li&gt;&#xA;&lt;li&gt;集成AI能力提升效率&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;智能场景12&#34;&gt;智能场景(12)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;产品智能检测&lt;/li&gt;&#xA;&lt;li&gt;疾病智能诊断&lt;/li&gt;&#xA;&lt;li&gt;千人千面的智能推荐&lt;/li&gt;&#xA;&lt;li&gt;销售预测和订货预测&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;结果优化10&#34;&gt;结果优化(10)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;文案优化&lt;/li&gt;&#xA;&lt;li&gt;优化数据结果&lt;/li&gt;&#xA;&lt;li&gt;内部检索平台&lt;/li&gt;&#xA;&lt;li&gt;市场情报概括&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;电商直播5&#34;&gt;电商直播(5)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;直播数字人&lt;/li&gt;&#xA;&lt;li&gt;文本驱动的数字人&lt;/li&gt;&#xA;&lt;li&gt;咨询服务数字人&lt;/li&gt;&#xA;&lt;li&gt;企业宣传数字人&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;音视频5&#34;&gt;音视频(5)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;音/视频自动切片&lt;/li&gt;&#xA;&lt;li&gt;口语练习视频制作&lt;/li&gt;&#xA;&lt;li&gt;短视频/创意视频制作&lt;/li&gt;&#xA;&lt;li&gt;prompt生成音乐文件&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>文字描述生成图片</title>
-      <link>https://www.samrainhan.com/posts/2023-01-14-text-to-generate-picture/</link>
-      <pubDate>Sat, 14 Jan 2023 20:38:19 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2023-01-14-text-to-generate-picture/</guid>
-      <description>&lt;ul&gt;&#xA;&lt;li&gt;最火的是： &lt;a href=&#34;https://openai.com/dall-e-2/&#34;&gt;https://openai.com/dall-e-2/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;清华的： &lt;a href=&#34;https://models.aminer.cn/CogView/&#34;&gt;https://models.aminer.cn/CogView/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;百度的： &lt;a href=&#34;https://wenxin.baidu.com/moduleApi/ernieVilg&#34;&gt;https://wenxin.baidu.com/moduleApi/ernieVilg&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;其他免费的：&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://art.elbo.ai/&#34;&gt;https://art.elbo.ai/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://creator.nolibox.com/guest&#34;&gt;https://creator.nolibox.com/guest&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>AI on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/ai/</link>
+		<description>Recent content in AI on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 07 Dec 2024 22:59:38 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/ai/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>PAAS趋势</title>
+				<link>https://www.samrainhan.com/posts/2024-12-07-trends-of-paas/</link>
+				<pubDate>Sat, 07 Dec 2024 22:59:38 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-12-07-trends-of-paas/</guid>
+				<description>&lt;p&gt;从钉钉、企微和飞书看到的趋势：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;从工具转变为PAAS平台&lt;/li&gt;&#xA;&lt;li&gt;把自己做小&lt;/li&gt;&#xA;&lt;li&gt;三者都在积极拓展生态伙伴，通过开放平台吸引更多的开发者和服务商，为企业提供更全面的解决方案。&lt;/li&gt;&#xA;&lt;li&gt;注重与 SaaS 应用的融合联动，打通不同系统和应用，提升企业数字化转型的效率。&lt;/li&gt;&#xA;&lt;li&gt;都在探索业务侧的增长空间，通过推出新的产品和服务，满足企业更深层次的需求。&lt;/li&gt;&#xA;&lt;li&gt;AI 技术成为重要的发展方向，利用大模型等技术提升产品的智能化水平，为企业带来更多的价值。&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>使用WPS协作来制作我的GTD工具链</title>
+				<link>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</link>
+				<pubDate>Fri, 15 Nov 2024 21:38:06 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</guid>
+				<description>&lt;h1 id=&#34;使用协作来制作我的gtd工具链&#34;&gt;使用协作来制作我的&lt;a href=&#34;https://baike.baidu.com/item/GTD/7384910&#34;&gt;GTD&lt;/a&gt;工具链：&lt;/h1&gt;&#xA;&lt;h2 id=&#34;1-创建只有我一个人的群然后给它重命名一个好听的名字比如我的叫我的一个人舞台然后再设计一个群logo我是用文字框图里面就一个字我&#34;&gt;1 创建只有我一个人的群，然后给它重命名一个好听的名字（比如我的叫“我的一个人舞台”），然后再设计一个群Logo（我是用文字框图，里面就一个字“我”）。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2-每天在协作里有发给我的任务如果发现不能在2分钟内完成的那么就转发给这个群等待我有空的时候再回到这个群里寻找未完成的任务去做任务完成后就点击撤回&#34;&gt;2 每天在协作里有发给我的任务，如果发现不能在2分钟内完成的，那么就转发给这个群。等待我有空的时候再回到这个群里，寻找未完成的任务去做。任务完成后，就点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3-如果我有自己想要做的任务或者我有一些突然的感悟都可以直接发到这个群里等有空的时候完成任务或者把感悟换个地方发表然后点击撤回&#34;&gt;3 如果我有自己想要做的任务，或者我有一些突然的感悟，都可以直接发到这个群里，等有空的时候完成任务或者把感悟换个地方发表，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4-如果有什么文件或url内容还没来得及看都可以发给这个群等有空的时候去看然后点击撤回&#34;&gt;4 如果有什么文件或URL内容还没来得及看，都可以发给这个群，等有空的时候去看，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;5-微信上收到办公类文件比如docx-pdf-xlsx-pptx我一般都会选择用其他应用打开然后选择wps协作再选择我的群这样这个文件就收进来不会丢了&#34;&gt;5 微信上收到办公类文件（比如docx, pdf, xlsx, pptx），我一般都会选择“用其他应用打开”，然后选择【WPS协作】，再选择我的群。这样这个文件就收进来不会丢了。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6-在云文档上新建了一个团队文档并给它重命名为我的幕僚然后把我认为重要的文件都复制进去然后在团队文档的设置中打开开关ai服务-团队文档智能问答&#34;&gt;6 在云文档上新建了一个团队文档，并给它重命名为“我的幕僚”。然后把我认为重要的文件都复制进去。然后在团队文档的设置中，打开开关“AI服务-团队文档智能问答”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;7-在协作里点智慧助理点击按钮创建在界面上输入名称描述并用ai生成头像点击下一步在界面上知识这块上点击在弹出框里选中刚刚新建的团队文档然后点击按钮确定关闭弹出框最后点击右上角的按钮完成创建在弹出框中点击同时上架&#34;&gt;7 在协作里点“智慧助理”，点击按钮“创建”，在界面上输入名称、描述，并用AI生成头像，点击“下一步”，在界面上【知识】这块上点击“+”，在弹出框里选中刚刚新建的团队文档，然后点击按钮“确定”关闭弹出框，最后点击右上角的按钮“完成创建”。在弹出框中点击“同时上架”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;8-在协作里选中我自建的群点右上角弹出群设置在其中点击群机器人在弹出框中点击添加机器人然后在弹出框中选中刚刚创建和上架的机器人系统提示添加成功&#34;&gt;8 在协作里，选中我自建的群，点右上角“&amp;hellip;”，弹出群设置。在其中点击【群机器人】，在弹出框中点击“添加机器人”，然后在弹出框中选中刚刚创建和上架的机器人，系统提示添加成功。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;9-在协作里使用机器人来和它交流即可&#34;&gt;9 在协作里，使用“@机器人”来和它交流即可。&lt;/h2&gt;</description>
+			</item>
+			<item>
+				<title>构建十个智能场景满足多样教学需求</title>
+				<link>https://www.samrainhan.com/posts/2024-08-08-build-ten-intelligent-scenarios-to-meet-diverse-teaching-needs/</link>
+				<pubDate>Thu, 08 Aug 2024 09:30:01 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-08-08-build-ten-intelligent-scenarios-to-meet-diverse-teaching-needs/</guid>
+				<description>&lt;p&gt;构建十个智能场景满足多样教学需求：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;24H智能学伴&lt;/li&gt;&#xA;&lt;li&gt;备课辅助&lt;/li&gt;&#xA;&lt;li&gt;教学管理&lt;/li&gt;&#xA;&lt;li&gt;数字人与国际化&lt;/li&gt;&#xA;&lt;li&gt;智能体协作&lt;/li&gt;&#xA;&lt;li&gt;知识图谱&lt;/li&gt;&#xA;&lt;li&gt;课堂授课帮手&lt;/li&gt;&#xA;&lt;li&gt;资源检索与推荐&lt;/li&gt;&#xA;&lt;li&gt;题库建设&lt;/li&gt;&#xA;&lt;li&gt;智能批改&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>企业AIGC实践案例小结</title>
+				<link>https://www.samrainhan.com/posts/2024-05-07-summary-of-enterprise-aigc-practice-cases/</link>
+				<pubDate>Tue, 07 May 2024 23:32:28 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-05-07-summary-of-enterprise-aigc-practice-cases/</guid>
+				<description>&lt;h1 id=&#34;内容生成39&#34;&gt;内容生成(39)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;结构化信息归纳总结&lt;/li&gt;&#xA;&lt;li&gt;文案、科研项目书生成&lt;/li&gt;&#xA;&lt;li&gt;宣传内容、广告等生成&lt;/li&gt;&#xA;&lt;li&gt;根据产品生成卖点介绍&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;办公辅助36&#34;&gt;办公辅助(36)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;会议纪要 、邮件编写&lt;/li&gt;&#xA;&lt;li&gt;合同管理、合同编写&lt;/li&gt;&#xA;&lt;li&gt;翻译、PPT制作等&lt;/li&gt;&#xA;&lt;li&gt;简历筛选、数据分析等&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;研发辅助-32&#34;&gt;研发辅助 ](32)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;测试场景编写&lt;/li&gt;&#xA;&lt;li&gt;程序故障诊断&lt;/li&gt;&#xA;&lt;li&gt;代码生成、Code Review&lt;/li&gt;&#xA;&lt;li&gt;技术选型、技术评审&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;美术设计32&#34;&gt;美术设计(32)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;3D模型设计&lt;/li&gt;&#xA;&lt;li&gt;批量产品图片处理&lt;/li&gt;&#xA;&lt;li&gt;线稿图生图、概念图设计&lt;/li&gt;&#xA;&lt;li&gt;图纸、海报等图片设计&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;客户交互31&#34;&gt;客户交互(31)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;企业大脑+知识库&lt;/li&gt;&#xA;&lt;li&gt;智能客服+智能工单&lt;/li&gt;&#xA;&lt;li&gt;智能营销获客机器人&lt;/li&gt;&#xA;&lt;li&gt;内部自动回复机器人&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;产品升级13&#34;&gt;产品升级(13)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;产线自动分拣&lt;/li&gt;&#xA;&lt;li&gt;产品增加AI插件&lt;/li&gt;&#xA;&lt;li&gt;LLM底层， 增加自有模型&lt;/li&gt;&#xA;&lt;li&gt;集成AI能力提升效率&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;智能场景12&#34;&gt;智能场景(12)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;产品智能检测&lt;/li&gt;&#xA;&lt;li&gt;疾病智能诊断&lt;/li&gt;&#xA;&lt;li&gt;千人千面的智能推荐&lt;/li&gt;&#xA;&lt;li&gt;销售预测和订货预测&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;结果优化10&#34;&gt;结果优化(10)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;文案优化&lt;/li&gt;&#xA;&lt;li&gt;优化数据结果&lt;/li&gt;&#xA;&lt;li&gt;内部检索平台&lt;/li&gt;&#xA;&lt;li&gt;市场情报概括&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;电商直播5&#34;&gt;电商直播(5)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;直播数字人&lt;/li&gt;&#xA;&lt;li&gt;文本驱动的数字人&lt;/li&gt;&#xA;&lt;li&gt;咨询服务数字人&lt;/li&gt;&#xA;&lt;li&gt;企业宣传数字人&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;音视频5&#34;&gt;音视频(5)&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;音/视频自动切片&lt;/li&gt;&#xA;&lt;li&gt;口语练习视频制作&lt;/li&gt;&#xA;&lt;li&gt;短视频/创意视频制作&lt;/li&gt;&#xA;&lt;li&gt;prompt生成音乐文件&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>文字描述生成图片</title>
+				<link>https://www.samrainhan.com/posts/2023-01-14-text-to-generate-picture/</link>
+				<pubDate>Sat, 14 Jan 2023 20:38:19 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2023-01-14-text-to-generate-picture/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;最火的是： &lt;a href=&#34;https://openai.com/dall-e-2/&#34;&gt;https://openai.com/dall-e-2/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;清华的： &lt;a href=&#34;https://models.aminer.cn/CogView/&#34;&gt;https://models.aminer.cn/CogView/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;百度的： &lt;a href=&#34;https://wenxin.baidu.com/moduleApi/ernieVilg&#34;&gt;https://wenxin.baidu.com/moduleApi/ernieVilg&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;其他免费的：&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://art.elbo.ai/&#34;&gt;https://art.elbo.ai/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://creator.nolibox.com/guest&#34;&gt;https://creator.nolibox.com/guest&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

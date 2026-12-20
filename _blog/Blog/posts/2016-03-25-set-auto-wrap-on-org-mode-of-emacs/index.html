@@ -6,20 +6,20 @@
 最近迷上了用orgmode写文章，但是渐渐发现有个小问题——一行文字太长了却不能自动换行。之前emacs上写markdown时是可以自动换行的。" />
 	<meta property="og:image" content=""/>
 	<meta property="og:url" content="https://www.samrainhan.com/posts/2016-03-25-set-auto-wrap-on-org-mode-of-emacs/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="orgmode中设置自动换行">
-  <meta property="og:description" content="orgmode中设置自动换行 最近迷上了用orgmode写文章，但是渐渐发现有个小问题——一行文字太长了却不能自动换行。之前emacs上写markdown时是可以自动换行的。">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2016-03-25T00:00:00+00:00">
-    <meta property="article:modified_time" content="2016-03-25T00:00:00+00:00">
-    <meta property="article:tag" content="Emacs">
-    <meta property="article:tag" content="Orgmode">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="orgmode中设置自动换行">
+	<meta property="og:description" content="orgmode中设置自动换行 最近迷上了用orgmode写文章，但是渐渐发现有个小问题——一行文字太长了却不能自动换行。之前emacs上写markdown时是可以自动换行的。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2016-03-25T00:00:00+00:00">
+		<meta property="article:modified_time" content="2016-03-25T00:00:00+00:00">
+		<meta property="article:tag" content="Emacs">
+		<meta property="article:tag" content="Orgmode">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="orgmode中设置自动换行">
-  <meta name="twitter:description" content="orgmode中设置自动换行 最近迷上了用orgmode写文章，但是渐渐发现有个小问题——一行文字太长了却不能自动换行。之前emacs上写markdown时是可以自动换行的。">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="orgmode中设置自动换行">
+	<meta name="twitter:description" content="orgmode中设置自动换行 最近迷上了用orgmode写文章，但是渐渐发现有个小问题——一行文字太长了却不能自动换行。之前emacs上写markdown时是可以自动换行的。">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -76,7 +76,7 @@
 (lambda () (setq truncate-lines nil)))
 </code></pre>
 <p>但是设置好了还是没效果</p>
-<p>继续股沟它哥了，发现这个帖子 <a href="http://forum.ubuntu.org.cn/viewtopic.php?f=68&amp;t=294165">http://forum.ubuntu.org.cn/viewtopic.php?f=68&amp;t=294165</a>，
+<p>继续股沟它哥了，发现这个帖子 <a href="http://forum.ubuntu.org.cn/viewtopic.php?f=68&amp;t=294165">http://forum.ubuntu.org.cn/viewtopic.php?f=68&t=294165</a>，
 但是最后其实给出的代码也是有问题的，我稍微改了下：</p>
 <pre><code>;; org 自动换行
 (add-hook 'org-mode-hook (lambda () (setq toggle-truncate-lines t)))
@@ -114,7 +114,7 @@
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

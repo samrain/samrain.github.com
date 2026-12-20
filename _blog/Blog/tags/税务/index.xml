@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>税务 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E7%A8%8E%E5%8A%A1/</link>
-    <description>Recent content in 税务 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Jul 2014 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E7%A8%8E%E5%8A%A1/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>税务局代开发票流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</link>
-      <pubDate>Thu, 24 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</guid>
-      <description>&lt;h1 id=&#34;准备材料清单&#34;&gt;准备材料清单&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;对方一般纳税人资格证复印件（对方为一般纳税人）&lt;/li&gt;&#xA;&lt;li&gt;双方合同&lt;/li&gt;&#xA;&lt;li&gt;印花税票，贴在合同上&lt;/li&gt;&#xA;&lt;li&gt;对方付款证明，如果未付款须写证明（确认开票金额和用途），并盖对方公章&lt;/li&gt;&#xA;&lt;li&gt;我公司的发票专用章、公章、开票员身份证原件&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;各种地理位置及注意事项&#34;&gt;各种地理位置及注意事项&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;税务所&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>税务 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E7%A8%8E%E5%8A%A1/</link>
+		<description>Recent content in 税务 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 24 Jul 2014 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E7%A8%8E%E5%8A%A1/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>税务局代开发票流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</link>
+				<pubDate>Thu, 24 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</guid>
+				<description>&lt;h1 id=&#34;准备材料清单&#34;&gt;准备材料清单&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;对方一般纳税人资格证复印件（对方为一般纳税人）&lt;/li&gt;&#xA;&lt;li&gt;双方合同&lt;/li&gt;&#xA;&lt;li&gt;印花税票，贴在合同上&lt;/li&gt;&#xA;&lt;li&gt;对方付款证明，如果未付款须写证明（确认开票金额和用途），并盖对方公章&lt;/li&gt;&#xA;&lt;li&gt;我公司的发票专用章、公章、开票员身份证原件&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;各种地理位置及注意事项&#34;&gt;各种地理位置及注意事项&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;税务所&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  日期要求：每个月最后四个工作日不对外工作&#xA;  时间要求：14:30前必须到，因为从15:00开始就不情愿开票了&#xA;  青浦区国税局第十三税务所&#xA;  地址：莲西公路4488弄100号近水秀路&#xA;  电话：39780940&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;农行&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  中国农业银行西岑支行&#xA;  地址：上海市青浦区金泽镇西岑社区西虹街365号&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;邮局&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  西岑邮政支局&#xA;  地址：上海市青浦区西岑街397号&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

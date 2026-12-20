@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>宋词 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E5%AE%8B%E8%AF%8D/</link>
-    <description>Recent content in 宋词 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Mon, 15 Jun 2015 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E5%AE%8B%E8%AF%8D/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>36首诗词</title>
-      <link>https://www.samrainhan.com/posts/2015-06-15-36-poems/</link>
-      <pubDate>Mon, 15 Jun 2015 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2015-06-15-36-poems/</guid>
-      <description>&lt;p&gt;##　01.《将进酒》·李白&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;　　君不见黄河之水天上来，奔流到海不复回。&lt;/p&gt;&#xA;&lt;p&gt;　　君不见高堂明镜悲白发，朝如青丝暮成雪。&lt;/p&gt;&#xA;&lt;p&gt;　　人生得意须尽欢，莫使金樽空对月。&lt;/p&gt;&#xA;&lt;p&gt;　　天生我材必有用，千金散尽还复来。&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>宋词 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E5%AE%8B%E8%AF%8D/</link>
+		<description>Recent content in 宋词 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 15 Jun 2015 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E5%AE%8B%E8%AF%8D/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>36首诗词</title>
+				<link>https://www.samrainhan.com/posts/2015-06-15-36-poems/</link>
+				<pubDate>Mon, 15 Jun 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2015-06-15-36-poems/</guid>
+				<description>&lt;p&gt;##　01.《将进酒》·李白&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;　　君不见黄河之水天上来，奔流到海不复回。&lt;/p&gt;&#xA;&lt;p&gt;　　君不见高堂明镜悲白发，朝如青丝暮成雪。&lt;/p&gt;&#xA;&lt;p&gt;　　人生得意须尽欢，莫使金樽空对月。&lt;/p&gt;&#xA;&lt;p&gt;　　天生我材必有用，千金散尽还复来。&lt;/p&gt;&#xA;&lt;p&gt;　　烹羊宰牛且为乐，会须一饮三百杯。&lt;/p&gt;&#xA;&lt;p&gt;　　岑夫子，丹丘生，将进酒，君莫停。&lt;/p&gt;&#xA;&lt;p&gt;　　与君歌一曲，请君为我侧耳听：&lt;/p&gt;&#xA;&lt;p&gt;　　钟鼓馔玉何足贵，但愿长醉不复醒。&lt;/p&gt;&#xA;&lt;p&gt;　　古来圣贤皆寂寞，惟有饮者留其名。&lt;/p&gt;&#xA;&lt;p&gt;　　陈王昔时宴平乐，斗酒十千恣欢谑。&lt;/p&gt;&#xA;&lt;p&gt;　　主人何为言少钱，径须沽取对君酌。&lt;/p&gt;&#xA;&lt;p&gt;　　五花马，千金裘，呼儿将出换美酒，与尔同销万古愁。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+	</channel>
 </rss>

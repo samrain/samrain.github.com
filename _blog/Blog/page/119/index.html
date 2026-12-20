@@ -7,15 +7,15 @@
 	<meta property="og:image" content=""/>
 	<link rel="alternate" type="application/rss+xml" href="https://www.samrainhan.com/index.xml" title="sam的小窝" />
 	<meta property="og:url" content="https://www.samrainhan.com/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="sam的小窝">
-  <meta property="og:description" content="学习 &amp; 生活">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="website">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="sam的小窝">
+	<meta property="og:description" content="学习 &amp; 生活">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="sam的小窝">
-  <meta name="twitter:description" content="学习 &amp; 生活">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="sam的小窝">
+	<meta name="twitter:description" content="学习 &amp; 生活">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -35,6 +35,7 @@
 	
 	
 		
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
 
 	<body>
@@ -62,6 +63,37 @@
 				<div class="site-description"></div>
 				
 				
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-07-27-remove-windows-service/">删除Windows服务</a></h1>
+					<time>Jul 27, 2015</time>
+					<br><div class="description">
+	
+	<p>用<code>sc.exe</code>这个Windows命令</p>
+<p>开始——运行——cmd.exe，然后输入sc就可以看到了。使用办法很简单：</p>
+<pre tabindex="0"><code># (如果服务名中间有空格，就需要前后加引号）
+sc delete &#34;服务名&#34;  
+</code></pre>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2015-07-27-remove-windows-service/">Read more ⟶</a>
+				</section>
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-07-23-backup-virtualbox/">备份virtualbox虚拟机</a></h1>
+					<time>Jul 23, 2015</time>
+					<br><div class="description">
+	
+	<h2 id="1确保虚拟机已经关闭">1.确保虚拟机已经关闭</h2>
+<p>查看还有没有运行的虚拟机。</p>
+<pre tabindex="0"><code>VBoxManage list runningvms
+</code></pre><h2 id="2备份虚拟机">2.备份虚拟机</h2>
+<pre tabindex="0"><code> VBoxManage export %虚拟机名称% --ovf20 --manifest -o %备份目录%/XXXX.ova
+</code></pre>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2015-07-23-backup-virtualbox/">Read more ⟶</a>
+				</section>
 				
 				<section class="list-item">
 					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-07-22-use-of-aws/">AWS使用心得</a></h1>
@@ -98,32 +130,6 @@
 					<a class="readmore" href="https://www.samrainhan.com/posts/2015-07-20-304-not-modified/">Read more ⟶</a>
 				</section>
 				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-07-16-tips/">好点子</a></h1>
-					<time>Jul 16, 2015</time>
-					<br><div class="description">
-	
-	<h2 id="创业团队中最好有一个音乐者他不会技术就只能从其他方面来考虑问题大大改善技术人员闷头苦做的习惯">创业团队中最好有一个音乐者，他不会技术，就只能从其他方面来考虑问题，大大改善技术人员闷头苦做的习惯</h2>
-<h2 id="把领导做成磨砺自己的工具">把领导做成磨砺自己的工具</h2>
-<h2 id="只带纸笔不带电脑站立开会提高注意力限制在22分钟内结束">只带纸笔，不带电脑，站立开会，提高注意力，限制在22分钟内结束。</h2>
-<h2 id="有一个仪式便于团队和个人可以更快的进入工作模式比如篮球比赛前大家一起高喊口号主要是迅速提高注意力">有一个仪式，便于团队和个人可以更快的进入工作模式。比如篮球比赛前大家一起高喊口号。主要是迅速提高注意力。</h2>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2015-07-16-tips/">Read more ⟶</a>
-				</section>
-				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-07-14-install-chinese-language-on-win2k3/">英文Windows VPS 安装中文包</a></h1>
-					<time>Jul 14, 2015</time>
-					<br><div class="description">
-	
-	<h2 id="why">Why</h2>
-<p>国外的VPS和服务器默认安装的服务器系统一般都是英文的Windows 2003 Web版或者Windows 2003 企业版。进去之后是英文的系统，而且由于国外VPS或服务器一般未安装东亚（中国韩国日本等国）语言支持，所以无法正常显示中文，因此我们需要使其支持中文，避免乱码。</p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2015-07-14-install-chinese-language-on-win2k3/">Read more ⟶</a>
-				</section>
-				
 				
 
 <ul class="pagination">
@@ -153,7 +159,7 @@
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

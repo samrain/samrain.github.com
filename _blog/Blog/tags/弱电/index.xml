@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>弱电 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E5%BC%B1%E7%94%B5/</link>
-    <description>Recent content in 弱电 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Thu, 29 Jan 2015 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E5%BC%B1%E7%94%B5/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>弱电装修建议</title>
-      <link>https://www.samrainhan.com/posts/2015-01-29-weak-renovation-proposal/</link>
-      <pubDate>Thu, 29 Jan 2015 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2015-01-29-weak-renovation-proposal/</guid>
-      <description>&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;电视机后放TV×1、网线×1、2/3口×４（可选错位五孔插座×2）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;插座有86（86×86）、118（118×72/155×72/197×72）、120（120×74/156×74/200×74/120*120）、&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>弱电 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E5%BC%B1%E7%94%B5/</link>
+		<description>Recent content in 弱电 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 Jan 2015 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E5%BC%B1%E7%94%B5/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>弱电装修建议</title>
+				<link>https://www.samrainhan.com/posts/2015-01-29-weak-renovation-proposal/</link>
+				<pubDate>Thu, 29 Jan 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2015-01-29-weak-renovation-proposal/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;电视机后放TV×1、网线×1、2/3口×４（可选错位五孔插座×2）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;插座有86（86×86）、118（118×72/155×72/197×72）、120（120×74/156×74/200×74/120*120）、&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;书桌下必须留网线×1、2/3口×６&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;每一层的中心点放网线×1、2/3口×1&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;预留固定电话共3处，三楼床头柜旁，二楼起居室和一楼客厅各一个点&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;因为门禁采用无线遥控方式，所以不用排线。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;监控+双向语音放在2个门口，都需要网线×１，2/3口×1&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;弱电箱放进地下室，为了容纳更多设备，必须要扩大&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;冷水用自来水，热水用软水，直饮水放在厨房&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;地下室只需要在未来可能锻炼的地方墙上预置TV×1、网线×1、2/3口×４（可选错位五孔插座×2）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;电视机下方放2/3口×2&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;尽量在每面墙中心处放2/3口×2&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;每个床头柜位置放2/3口×4，高度超过柜子&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;一般电源高度距地30cm&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;阳光房内墙侧需要2/3口×8&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在卫生间台盆旁预留一个2/3口给电动牙刷充电&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;书桌下一律放2/3口×６，网线*1&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;楼梯上要放电源,每2层中间放2/3口×2&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;大门口外要放电源和网线&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;空调放面板+遥控，如果是放面板还要考虑线。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;弱电箱中要放2/3口×8，至少14根网络出线，预留1根光纤进线，1根TV进线，8根TV出线，TV1拖8转换器&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

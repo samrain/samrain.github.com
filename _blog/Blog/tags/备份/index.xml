@@ -1,40 +1,45 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>备份 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E5%A4%87%E4%BB%BD/</link>
-    <description>Recent content in 备份 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Wed, 08 Jun 2016 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E5%A4%87%E4%BB%BD/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>使用tsunami-udp备份</title>
-      <link>https://www.samrainhan.com/posts/2016-06-08-tsunami-udp/</link>
-      <pubDate>Wed, 08 Jun 2016 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2016-06-08-tsunami-udp/</guid>
-      <description>&lt;h2 id=&#34;在需要备份的服务器上&#34;&gt;在需要备份的服务器上&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;h3 id=&#34;安装tsunami-udp&#34;&gt;安装tsunami-udp&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;下载&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://pan.baidu.com/s/1mgHXmXU&#34;&gt;http://pan.baidu.com/s/1mgHXmXU&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;安装&lt;/p&gt;&#xA;&lt;p&gt;make &amp;amp;&amp;amp; sudo make install&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;启动tsunami-udp&#34;&gt;启动tsunami-udp:&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h3&gt;&#xA;&lt;pre&gt;&lt;code&gt;cd ~/Downloads/virtualbox-bk//141125 &amp;amp;&amp;amp; tsunamid *&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;h2 id=&#34;在备份服务器上&#34;&gt;在备份服务器上&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;pre&gt;&lt;code&gt;tsunami&#xA;connect 192.168.1.5&#xA;get *&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
-    </item>
-    <item>
-      <title>如何备份金蝶KIS帐套</title>
-      <link>https://www.samrainhan.com/posts/2016-06-06-how-to-backup-kindee-kis/</link>
-      <pubDate>Mon, 06 Jun 2016 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2016-06-06-how-to-backup-kindee-kis/</guid>
-      <description>&lt;p&gt;屏幕左下角的开始，程序，找金蝶k3的菜单，找中间层，账套管理，进入后有界面的&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>备份virtualbox虚拟机</title>
-      <link>https://www.samrainhan.com/posts/2015-07-23-backup-virtualbox/</link>
-      <pubDate>Thu, 23 Jul 2015 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2015-07-23-backup-virtualbox/</guid>
-      <description>&lt;h2 id=&#34;1确保虚拟机已经关闭&#34;&gt;1.确保虚拟机已经关闭&lt;/h2&gt;&#xA;&lt;p&gt;查看还有没有运行的虚拟机。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;VBoxManage list runningvms&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;2备份虚拟机&#34;&gt;2.备份虚拟机&lt;/h2&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt; VBoxManage export %虚拟机名称% --ovf20 --manifest -o %备份目录%/XXXX.ova&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
-    </item>
-    <item>
-      <title>如何安装bacula</title>
-      <link>https://www.samrainhan.com/posts/2015-03-04-install-bacula/</link>
-      <pubDate>Wed, 04 Mar 2015 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2015-03-04-install-bacula/</guid>
-      <description>&lt;p&gt;bacula是著名的备份软件，&lt;a href=&#34;http://www.bacula.org/&#34;&gt;官网在此&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;##服务器安装&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;sudo apt-get install gcc g++ sqlite libsqlite3-dev make&#xA;cd bacula-*&#xA;./configure -with-sqlite3&#xA;make&#xA;sudo make install&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;##客户端安装&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;cd bacula-*&#xA;./configure --prefix=/opt/bacula --enable-client-only&#xA;make&#xA;sudo make install&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>备份 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E5%A4%87%E4%BB%BD/</link>
+		<description>Recent content in 备份 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 08 Jun 2016 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E5%A4%87%E4%BB%BD/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>使用tsunami-udp备份</title>
+				<link>https://www.samrainhan.com/posts/2016-06-08-tsunami-udp/</link>
+				<pubDate>Wed, 08 Jun 2016 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2016-06-08-tsunami-udp/</guid>
+				<description>&lt;h2 id=&#34;在需要备份的服务器上&#34;&gt;在需要备份的服务器上&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;h3 id=&#34;安装tsunami-udp&#34;&gt;安装tsunami-udp&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;下载&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://pan.baidu.com/s/1mgHXmXU&#34;&gt;http://pan.baidu.com/s/1mgHXmXU&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;安装&lt;/p&gt;&#xA;&lt;p&gt;make &amp;amp;&amp;amp; sudo make install&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;启动tsunami-udp&#34;&gt;启动tsunami-udp:&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h3&gt;&#xA;&lt;pre&gt;&lt;code&gt;cd ~/Downloads/virtualbox-bk//141125 &amp;amp;&amp;amp; tsunamid *&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;h2 id=&#34;在备份服务器上&#34;&gt;在备份服务器上&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;pre&gt;&lt;code&gt;tsunami&#xA;connect 192.168.1.5&#xA;get *&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+			<item>
+				<title>如何备份金蝶KIS帐套</title>
+				<link>https://www.samrainhan.com/posts/2016-06-06-how-to-backup-kindee-kis/</link>
+				<pubDate>Mon, 06 Jun 2016 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2016-06-06-how-to-backup-kindee-kis/</guid>
+				<description>&lt;p&gt;屏幕左下角的开始，程序，找金蝶k3的菜单，找中间层，账套管理，进入后有界面的&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>备份virtualbox虚拟机</title>
+				<link>https://www.samrainhan.com/posts/2015-07-23-backup-virtualbox/</link>
+				<pubDate>Thu, 23 Jul 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2015-07-23-backup-virtualbox/</guid>
+				<description>&lt;h2 id=&#34;1确保虚拟机已经关闭&#34;&gt;1.确保虚拟机已经关闭&lt;/h2&gt;&#xA;&lt;p&gt;查看还有没有运行的虚拟机。&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;VBoxManage list runningvms&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;2备份虚拟机&#34;&gt;2.备份虚拟机&lt;/h2&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt; VBoxManage export %虚拟机名称% --ovf20 --manifest -o %备份目录%/XXXX.ova&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+			<item>
+				<title>如何安装bacula</title>
+				<link>https://www.samrainhan.com/posts/2015-03-04-install-bacula/</link>
+				<pubDate>Wed, 04 Mar 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2015-03-04-install-bacula/</guid>
+				<description>&lt;p&gt;bacula是著名的备份软件，&lt;a href=&#34;http://www.bacula.org/&#34;&gt;官网在此&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;##服务器安装&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;sudo apt-get install gcc g++ sqlite libsqlite3-dev make&#xA;cd bacula-*&#xA;./configure -with-sqlite3&#xA;make&#xA;sudo make install&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;##客户端安装&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;cd bacula-*&#xA;./configure --prefix=/opt/bacula --enable-client-only&#xA;make&#xA;sudo make install&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+	</channel>
 </rss>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html><head lang="en">
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge"><title>录操作视频，到底用啥？ - sam的小窝</title><meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="
+选型建议（一句话版）:
+
+想让 AI 完全接管，追求“一句话出片” → 选 Pagecast（如果有 MCP 环境）或 Take5（接受一定的非确定性）。
+想零学习成本，自己操作一遍就出视频/手册 → 选 Mimik（最轻量，本地优先，多格式导出）。
+不排斥配置文件，但想要更现代的效果和零环境搭建 → 选 webreel（Vercel 出品，光标动画、HUD、自动装环境）。
+希望工具帮你“想”出演示场景，而不是你手动罗列步骤 → 选 auto-video-generator（页面分析 &#43; 场景生成 &#43; TTS 旁白）。
+
+一个实用的组合策略：如果你愿意稍微投入一点搭建成本，Mimik 负责快速捕获操作流程（自动生成带截图的步骤记录），然后用 Take5 或 Pagecast 基于这些步骤或场景描述生成 polished 的视频，可以在“自动化程度”和“成品质量”之间取得很好的平衡。" />
+	<meta property="og:image" content=""/>
+	<meta property="og:url" content="https://www.samrainhan.com/posts/2026-12-19-recording-how-to-videos/">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="录操作视频，到底用啥？">
+	<meta property="og:description" content="选型建议（一句话版）:
+想让 AI 完全接管，追求“一句话出片” → 选 Pagecast（如果有 MCP 环境）或 Take5（接受一定的非确定性）。 想零学习成本，自己操作一遍就出视频/手册 → 选 Mimik（最轻量，本地优先，多格式导出）。 不排斥配置文件，但想要更现代的效果和零环境搭建 → 选 webreel（Vercel 出品，光标动画、HUD、自动装环境）。 希望工具帮你“想”出演示场景，而不是你手动罗列步骤 → 选 auto-video-generator（页面分析 &#43; 场景生成 &#43; TTS 旁白）。 一个实用的组合策略：如果你愿意稍微投入一点搭建成本，Mimik 负责快速捕获操作流程（自动生成带截图的步骤记录），然后用 Take5 或 Pagecast 基于这些步骤或场景描述生成 polished 的视频，可以在“自动化程度”和“成品质量”之间取得很好的平衡。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-19T22:39:17+08:00">
+		<meta property="article:modified_time" content="2026-12-19T22:39:17+08:00">
+		<meta property="article:tag" content="操作">
+		<meta property="article:tag" content="视频">
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="录操作视频，到底用啥？">
+	<meta name="twitter:description" content="选型建议（一句话版）:
+想让 AI 完全接管，追求“一句话出片” → 选 Pagecast（如果有 MCP 环境）或 Take5（接受一定的非确定性）。 想零学习成本，自己操作一遍就出视频/手册 → 选 Mimik（最轻量，本地优先，多格式导出）。 不排斥配置文件，但想要更现代的效果和零环境搭建 → 选 webreel（Vercel 出品，光标动画、HUD、自动装环境）。 希望工具帮你“想”出演示场景，而不是你手动罗列步骤 → 选 auto-video-generator（页面分析 &#43; 场景生成 &#43; TTS 旁白）。 一个实用的组合策略：如果你愿意稍微投入一点搭建成本，Mimik 负责快速捕获操作流程（自动生成带截图的步骤记录），然后用 Take5 或 Pagecast 基于这些步骤或场景描述生成 polished 的视频，可以在“自动化程度”和“成品质量”之间取得很好的平衡。">
+<script src="https://www.samrainhan.com/js/feather.min.js"></script>
+	
+	
+        <link href="https://www.samrainhan.com/css/fonts.2c2227b81b1970a03e760aa2e6121cd01f87c88586803cbb282aa224720a765f.css" rel="stylesheet">
+	
+
+	
+	<link rel="stylesheet" type="text/css" media="screen" href="https://www.samrainhan.com/css/main.ac08a4c9714baa859217f92f051deb58df2938ec352b506df655005dcaf98cc0.css" />
+		<link id="darkModeStyle" rel="stylesheet" type="text/css" href="https://www.samrainhan.com/css/dark.726cd11ca6eb7c4f7d48eb420354f814e5c1b94281aaf8fd0511c1319f7f78a4.css" media="(prefers-color-scheme: dark)"  />
+	
+
+	
+	
+
+	
+	
+	
+	
+		
+</head>
+<body>
+        <div class="content"><header>
+	<div class="main">
+		<a href="https://www.samrainhan.com/">sam的小窝</a>
+	</div>
+	<nav>
+		
+		<a href="https://www.samrainhan.com/">Home</a>
+		
+		<a href="https://www.samrainhan.com/posts">Writings</a>
+		
+		<a href="https://www.samrainhan.com/tags">Tags</a>
+		
+		<a href="https://www.samrainhan.com/about">About</a>
+		
+		
+	</nav>
+</header>
+
+<main>
+	<article>
+		<div class="title">
+			<h1 class="title">录操作视频，到底用啥？</h1>
+			<div class="meta">Posted on Dec 19, 2026</div>
+		</div>
+		
+
+		<section class="body">
+			<p><img src="https://www.samrainhan.com/images/2026/12/recording-how-to-videos.webp" alt="录操作视频，到底用啥？"></p>
+<p>选型建议（一句话版）:</p>
+<ul>
+<li>想让 AI 完全接管，追求“一句话出片” → 选 Pagecast（如果有 MCP 环境）或 Take5（接受一定的非确定性）。</li>
+<li>想零学习成本，自己操作一遍就出视频/手册 → 选 Mimik（最轻量，本地优先，多格式导出）。</li>
+<li>不排斥配置文件，但想要更现代的效果和零环境搭建 → 选 webreel（Vercel 出品，光标动画、HUD、自动装环境）。</li>
+<li>希望工具帮你“想”出演示场景，而不是你手动罗列步骤 → 选 auto-video-generator（页面分析 + 场景生成 + TTS 旁白）。</li>
+</ul>
+<p>一个实用的组合策略：如果你愿意稍微投入一点搭建成本，Mimik 负责快速捕获操作流程（自动生成带截图的步骤记录），然后用 Take5 或 Pagecast 基于这些步骤或场景描述生成 polished 的视频，可以在“自动化程度”和“成品质量”之间取得很好的平衡。</p>
+
+		</section>
+
+		<div class="post-tags">
+			
+			
+			<nav class="nav tags">
+				<ul class="tags">
+					
+					<li><a href="https://www.samrainhan.com/tags/%E6%93%8D%E4%BD%9C">操作</a></li>
+					
+					<li><a href="https://www.samrainhan.com/tags/%E8%A7%86%E9%A2%91">视频</a></li>
+					
+				</ul>
+			</nav>
+			
+			
+		</div>
+		</article>
+</main>
+<footer>
+    <div style="display: flex"><a class="soc" href="" rel="me" title="github"
+            ><i data-feather=""></i
+        ></a>
+        <a class="border"></a><a class="soc" href="" rel="me" title="linkedin"
+            ><i data-feather=""></i
+        ></a>
+        <a class="border"></a><a class="soc" href="" rel="me" title="email"
+            ><i data-feather=""></i
+        ></a>
+        <a class="border"></a></div>
+    <div class="footer-info">
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        with <a href="https://gohugo.io">Hugo</a>
+    </div>
+</footer>
+  <script>
+    feather.replace();
+</script></div>
+    </body>
+</html>

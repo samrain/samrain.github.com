@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>项目博客 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E9%A1%B9%E7%9B%AE%E5%8D%9A%E5%AE%A2/</link>
-    <description>Recent content in 项目博客 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Tue, 27 Nov 2012 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E9%A1%B9%E7%9B%AE%E5%8D%9A%E5%AE%A2/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Github简单使用</title>
-      <link>https://www.samrainhan.com/posts/2012-11-27-simple-to-use-github/</link>
-      <pubDate>Tue, 27 Nov 2012 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2012-11-27-simple-to-use-github/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://docs.google.com/open?id=0B1DrsqrLRzeILXhqWG1tZmVYT28&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h1 id=&#34;注册github帐号&#34;&gt;&lt;a href=&#34;https://github.com/signup/free&#34;&gt;注册Github帐号&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;h1 id=&#34;建立第一个项目&#34;&gt;&lt;a href=&#34;https://github.com/new&#34;&gt;建立第一个项目&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;h1 id=&#34;配置本地计算机&#34;&gt;配置本地计算机&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;检查现有的ssh key&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  cd ~/.ssh&#xD;&#xA;&#xA;  如果显示“No such file or directory”,那么请执行第3步&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;备份和删除老key&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  mkdir key_backup&#xD;&#xA;&#xA;  cp id_rsa* key_backup&#xD;&#xA;&#xA;  rm id_rsa*&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;生成新的SSH Key&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>项目博客 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E9%A1%B9%E7%9B%AE%E5%8D%9A%E5%AE%A2/</link>
+		<description>Recent content in 项目博客 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 27 Nov 2012 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E9%A1%B9%E7%9B%AE%E5%8D%9A%E5%AE%A2/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Github简单使用</title>
+				<link>https://www.samrainhan.com/posts/2012-11-27-simple-to-use-github/</link>
+				<pubDate>Tue, 27 Nov 2012 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2012-11-27-simple-to-use-github/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://docs.google.com/open?id=0B1DrsqrLRzeILXhqWG1tZmVYT28&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h1 id=&#34;注册github帐号&#34;&gt;&lt;a href=&#34;https://github.com/signup/free&#34;&gt;注册Github帐号&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;h1 id=&#34;建立第一个项目&#34;&gt;&lt;a href=&#34;https://github.com/new&#34;&gt;建立第一个项目&lt;/a&gt;&lt;/h1&gt;&#xA;&lt;h1 id=&#34;配置本地计算机&#34;&gt;配置本地计算机&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;检查现有的ssh key&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  cd ~/.ssh&#xD;&#xA;&#xA;  如果显示“No such file or directory”,那么请执行第3步&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;备份和删除老key&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  mkdir key_backup&#xD;&#xA;&#xA;  cp id_rsa* key_backup&#xD;&#xA;&#xA;  rm id_rsa*&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;生成新的SSH Key&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  ssh-keygen -t rsa -C &amp;quot;samrainhan@gmail.com&amp;quot;&#xD;&#xA;&#xA;  看见提示就回车&#xD;&#xA;&#xA;  输入2遍加密串&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;复制文件id_rsa.pub中内容&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;到&lt;a href=&#34;https://github.com/settings/ssh&#34;&gt;Github帐户设置&lt;/a&gt;中粘帖到框“Key”中，然后点【Add key】&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;测试SSH Key&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  ssh -T git@github.com&#xD;&#xA;&#xA;  如果看到以下情况输入“yes”&#xD;&#xA;&#xA;  The authenticity of host &#39;github.com (207.97.227.239)&#39; can&#39;t be established. RSA key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48. Are you sure you want to continue connecting (yes/no)?&#xD;&#xA;&#xA;  如果有输入框要求输入密码,那么输入以上设置的加密串&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;设置帐户&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  git config --global user.name &amp;quot;Hanyu&amp;quot;&#xD;&#xA;&#xA;  git config --global user.email &amp;quot;samrainhan@gmail.com&amp;quot;&#xD;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

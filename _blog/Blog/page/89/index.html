@@ -7,15 +7,15 @@
 	<meta property="og:image" content=""/>
 	<link rel="alternate" type="application/rss+xml" href="https://www.samrainhan.com/index.xml" title="sam的小窝" />
 	<meta property="og:url" content="https://www.samrainhan.com/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="sam的小窝">
-  <meta property="og:description" content="学习 &amp; 生活">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="website">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="sam的小窝">
+	<meta property="og:description" content="学习 &amp; 生活">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="sam的小窝">
-  <meta name="twitter:description" content="学习 &amp; 生活">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="sam的小窝">
+	<meta name="twitter:description" content="学习 &amp; 生活">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -35,6 +35,7 @@
 	
 	
 		
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
 
 	<body>
@@ -62,6 +63,40 @@
 				<div class="site-description"></div>
 				
 				
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-12-look-for-sql-server-tables-without-a-clustered-index/">如何找到没有聚集索引的表</a></h1>
+					<time>Sep 12, 2018</time>
+					<br><div class="description">
+	
+	<p>sql如下：</p>
+<pre><code>SELECT TOP 1000 o.name, i.type_desc, o.type_desc, o.create_date
+FROM sys.indexes i
+INNER JOIN sys.objects o
+ON i.object_id = o.object_id
+WHERE o.type_desc = 'USER_TABLE'
+AND i.type_desc = 'HEAP'
+ORDER BY o.name
+GO
+</code></pre>
+<p>参考：</p>
+<p><a href="https://www.mssqltips.com/sqlservertip/2510/sql-server-tables-without-a-clustered-index/">https://www.mssqltips.com/sqlservertip/2510/sql-server-tables-without-a-clustered-index/</a></p>
+<p><a href="https://www.brentozar.com/blitz/heaps-tables-without-primary-key-clustered-index/">https://www.brentozar.com/blitz/heaps-tables-without-primary-key-clustered-index/</a></p>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-look-for-sql-server-tables-without-a-clustered-index/">Read more ⟶</a>
+				</section>
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-12-the-continuous-delivery-maturity-model/">持续实施成熟度模型</a></h1>
+					<time>Sep 12, 2018</time>
+					<br><div class="description">
+	
+	<p><img src="https://dn-samrain.qbox.me/%E6%8C%81%E7%BB%AD%E5%AE%9E%E6%96%BD%E6%88%90%E7%86%9F%E5%BA%A6%E6%A8%A1%E5%9E%8B.jpg" alt="持续实施成熟度模型"></p>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-the-continuous-delivery-maturity-model/">Read more ⟶</a>
+				</section>
 				
 				<section class="list-item">
 					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-12-map-of-continuous-delivery/">持续发布的各个阶段</a></h1>
@@ -101,42 +136,6 @@
 					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-code-inspection-tool-for-net/">Read more ⟶</a>
 				</section>
 				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-12-how-to-make-unique-id/">怎样生成唯一ID</a></h1>
-					<time>Sep 12, 2018</time>
-					<br><div class="description">
-	
-	<h2 id="1-数据库自增长序列或字段">1. 数据库自增长序列或字段</h2>
-<p>最常见的方式。利用数据库，全数据库唯一。</p>
-<p>优点：</p>
-<ul>
-<li>
-<p>简单，代码方便，性能可以接受。</p>
-</li>
-<li>
-<p>数字ID天然排序，对分页或者需要排序的结果很有帮助。</p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-how-to-make-unique-id/">Read more ⟶</a>
-				</section>
-				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-12-resize-your-windows-to-the-golden-ratio-in-emacs/">在Emacs中按照黄金分割比例调整屏幕</a></h1>
-					<time>Sep 12, 2018</time>
-					<br><div class="description">
-	
-	<p>after install golden ratio package,let&rsquo;s add it:</p>
-<pre><code>(use-package golden-ratio
-  :ensure t
-  :diminish golden-ratio-mode
-  :init
-  (golden-ratio-mode 1))
-</code></pre>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-resize-your-windows-to-the-golden-ratio-in-emacs/">Read more ⟶</a>
-				</section>
-				
 				
 
 <ul class="pagination">
@@ -166,7 +165,7 @@
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

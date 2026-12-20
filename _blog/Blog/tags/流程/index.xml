@@ -1,110 +1,115 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>流程 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E6%B5%81%E7%A8%8B/</link>
-    <description>Recent content in 流程 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Wed, 18 Dec 2024 07:33:15 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E6%B5%81%E7%A8%8B/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>非端项目简易流程</title>
-      <link>https://www.samrainhan.com/posts/2024-12-18-simple-process-for-non-terminal-projects/</link>
-      <pubDate>Wed, 18 Dec 2024 07:33:15 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-12-18-simple-process-for-non-terminal-projects/</guid>
-      <description>&lt;p&gt;生成的图片在此： &lt;a href=&#34;https://kdocs.cn/l/cvxr13rl89eh&#34;&gt;https://kdocs.cn/l/cvxr13rl89eh&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;D2的代码在此：&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;title: &amp;#34;非端项目简易流程&amp;#34;&#xA;sales_opportunity: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;销售获得商机&amp;#34;&#xA;}&#xA;sales_communication: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;销售独立和客户交流&amp;#34;&#xA;}&#xA;opportunity_valid: {&#xA;  shape: diamond&#xA;  label: &amp;#34;商机是否靠谱?&amp;#34;&#xA;}&#xA;reject_customer: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;回绝客户&amp;#34;&#xA;}&#xA;end: {&#xA;  shape: circle&#xA;  label: &amp;#34;结束&amp;#34;&#xA;}&#xA;standard_product_satisfy: {&#xA;  shape: diamond&#xA;  label: &amp;#34;标品是否满足客户需求&amp;#34;&#xA;}&#xA;follow_opportunity: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;继续跟进商机&amp;#34;&#xA;}&#xA;collect_requirements: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;售前整理客户需求&amp;#34;&#xA;}&#xA;confirm_requirements: {&#xA;  shape: diamond&#xA;  label: &amp;#34;客户是否确认需求&amp;#34;&#xA;}&#xA;evaluate_workload: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;评估定开工作量和计划&amp;#34;&#xA;}&#xA;project_approval: {&#xA;  shape: diamond&#xA;  label: &amp;#34;立项审批是否通过&amp;#34;&#xA;}&#xA;bidding: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;招投标&amp;#34;&#xA;}&#xA;sign_contract: {&#xA;  shape: diamond&#xA;  label: &amp;#34;是否签约&amp;#34;&#xA;}&#xA;production: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;投产&amp;#34;&#xA;}&#xA;promotion: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;推广&amp;#34;&#xA;}&#xA;&#xA;sales_opportunity -&amp;gt; sales_communication&#xA;sales_communication -&amp;gt; opportunity_valid&#xA;opportunity_valid -&amp;gt; reject_customer: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;reject_customer -&amp;gt; end&#xA;opportunity_valid -&amp;gt; standard_product_satisfy: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;standard_product_satisfy -&amp;gt; follow_opportunity: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;standard_product_satisfy -&amp;gt; collect_requirements: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;collect_requirements -&amp;gt; confirm_requirements&#xA;confirm_requirements -&amp;gt; evaluate_workload: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;confirm_requirements -&amp;gt; collect_requirements: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;evaluate_workload -&amp;gt; project_approval&#xA;project_approval -&amp;gt; evaluate_workload: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;project_approval -&amp;gt; follow_opportunity: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;follow_opportunity -&amp;gt; bidding&#xA;bidding -&amp;gt; sign_contract&#xA;sign_contract -&amp;gt; production: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;sign_contract -&amp;gt; end: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;production -&amp;gt; promotion&#xA;promotion -&amp;gt; end&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
-    </item>
-    <item>
-      <title>申请和收回原厂人力资源流程</title>
-      <link>https://www.samrainhan.com/posts/2024-12-03-the-human-resources-process-for-applying-and-recalling-from-the-original-factory/</link>
-      <pubDate>Tue, 03 Dec 2024 10:13:36 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-12-03-the-human-resources-process-for-applying-and-recalling-from-the-original-factory/</guid>
-      <description>&lt;h2 id=&#34;1简单流程&#34;&gt;1.简单流程&lt;/h2&gt;&#xA;&lt;p&gt;开始》申请》评审》使用》检查》收回》回顾》结束&lt;/p&gt;&#xA;&lt;h2 id=&#34;2稍复杂流程&#34;&gt;2.稍复杂流程&lt;/h2&gt;&#xA;&lt;p&gt;业务部门申请》业务部门负责人审核》资源管理部门审查》评估》判断是否内部资源就能满足，不能满足则发送给其他部门征求意见（比如服务商管理组）》其他部门评估成本》资源管理部门汇总意见提交给更高领导审批》审批通过，资源管理部门协同采购部门筛选合适服务商》服务商提供方案、报价和人员资质等信息》资源管理部门协同业务部门审核信息》服务商派出人员》资源管理部门与服务商明确工作任务、汇报关系、绩效考核等，并通知接受人员，正式开展工作。》任务完成后，业务部门对表现进行全面评估并申请收回》资源管理部门审核》审核通过后通知服务商》工作交接，撤离项目》费用结算与反馈收集》结束。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Git@OSC 简单流程</title>
-      <link>https://www.samrainhan.com/posts/2015-06-18-simple-process-at-git@osc/</link>
-      <pubDate>Thu, 18 Jun 2015 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2015-06-18-simple-process-at-git@osc/</guid>
-      <description>&lt;h2 id=&#34;私有项目流程&#34;&gt;私有项目流程&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B1.webp&#34; alt=&#34;1&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B2.webp&#34; alt=&#34;2&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B3.webp&#34; alt=&#34;3&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;公有项目流程&#34;&gt;公有项目流程&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B1.webp&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B2.webp&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B3.webp&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>制度变更流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-31-institutional-change-process/</link>
-      <pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-31-institutional-change-process/</guid>
-      <description>&lt;p&gt;随着使用的深入和公司的发展，业务流程和制度也会更新。需要有相应的制度变更流程&lt;/p&gt;&#xA;&lt;p&gt;第一步，由制度修改人提交变更申请及变更草案到制度审核委员会邮箱&lt;/p&gt;&#xA;&lt;p&gt;第二步，由制度审核委员会邮箱转发给所有成员&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>员工待招聘名额确定流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-quota-to-be-determined-process/</link>
-      <pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-quota-to-be-determined-process/</guid>
-      <description>&lt;p&gt;###根据既定计划或者部门预算&lt;/p&gt;&#xA;&lt;p&gt;在年初或者年中，根据公司的总体目标，部门编制年度/半年度计划及预算。计划包括时间点及完成的目标及考核标准，预算按照用途，可以分为一般工资、运营费用（含软硬件及网络服务费）、新产品开发费用。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>员工招聘流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-process/</link>
-      <pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-process/</guid>
-      <description>&lt;p&gt;人事部收到审批通过的人员招聘要求（JD、薪酬标准、最晚到岗时间和招聘负责人等）&lt;/p&gt;&#xA;&lt;p&gt;第一步，人事部采用各种方法寻找符合要求的人员。当发现有适合人员，把相关简历发给招聘负责人，由其确认是否需要进一步接触；&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>员工换岗流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-31-employees-changing-of-the-guard-process/</link>
-      <pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-31-employees-changing-of-the-guard-process/</guid>
-      <description>&lt;p&gt;第一步，人事部发出Offer给原部门负责人和用人单位负责人&lt;/p&gt;&#xA;&lt;p&gt;第二步，用人单位负责人和原部门负责人回复同意&lt;/p&gt;&#xA;&lt;p&gt;第三步，人事部发出正式offer给员工邮箱，同时抄送给原部门负责人和用人单位负责人。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>员工离职流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-31-employee-turnover-process/</link>
-      <pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-31-employee-turnover-process/</guid>
-      <description>&lt;p&gt;第一步，员工发辞职报告邮件给部门负责人&lt;/p&gt;&#xA;&lt;p&gt;第二步，部门负责人回复同意后抄送给人事部专用邮箱&lt;/p&gt;&#xA;&lt;p&gt;第三步，该邮件经过人事部审核通过后，转发至IT部指定邮箱。&lt;/p&gt;&#xA;&lt;p&gt;第四步，IT管理员立刻回收电脑，并关闭该员工所有权限。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>新员工入职流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-31-checkin-process-for-new-employees/</link>
-      <pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-31-checkin-process-for-new-employees/</guid>
-      <description>&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;人事部发出Offer给用人单位负责人&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;用人单位负责人回复同意&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;人事部发出正式offer给新员工个人邮箱，同时抄送给用人单位负责人。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;用人单位负责人发邮件给人事部专用邮箱，要求给新员工准备入职手续。邮件内容包括：人员的姓名、是否需要电脑、电脑配置。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>资源申请流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-31-resources-application-process/</link>
-      <pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-31-resources-application-process/</guid>
-      <description>&lt;p&gt;第一步，员工发资源申请报告给部门负责人&lt;/p&gt;&#xA;&lt;p&gt;第二步，根据资源的多少和紧急程度，可能会提交到更高一级的人员来进行审批&lt;/p&gt;&#xA;&lt;p&gt;第三步，根据资源类型的不同来分，例如办公环境帐号、生产环境帐号、测试环境帐号，或者是电脑、其他IT设备等&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>税务局代开发票流程</title>
-      <link>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</link>
-      <pubDate>Thu, 24 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</guid>
-      <description>&lt;h1 id=&#34;准备材料清单&#34;&gt;准备材料清单&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;对方一般纳税人资格证复印件（对方为一般纳税人）&lt;/li&gt;&#xA;&lt;li&gt;双方合同&lt;/li&gt;&#xA;&lt;li&gt;印花税票，贴在合同上&lt;/li&gt;&#xA;&lt;li&gt;对方付款证明，如果未付款须写证明（确认开票金额和用途），并盖对方公章&lt;/li&gt;&#xA;&lt;li&gt;我公司的发票专用章、公章、开票员身份证原件&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;各种地理位置及注意事项&#34;&gt;各种地理位置及注意事项&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;税务所&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>客户营销流程最佳实践</title>
-      <link>https://www.samrainhan.com/posts/2013-12-12-customer-marketing-process-best-practices/</link>
-      <pubDate>Thu, 12 Dec 2013 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2013-12-12-customer-marketing-process-best-practices/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://drive.google.com/file/d/0B1DrsqrLRzeISnNNNDJWaGN4NGM/edit?usp=sharing&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1研究客户也许就是你自己寻找他觉得不爽的地方&#34;&gt;1.研究客户（也许就是你自己），寻找他觉得不爽的地方&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2问客户想不想爽&#34;&gt;2.问客户想不想爽&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3客户说想&#34;&gt;3.客户说想&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4我们提时间计划预算和目标&#34;&gt;4.我们提时间计划、预算和目标&lt;/h2&gt;&#xA;&lt;h2 id=&#34;5我们和客户一起努力&#34;&gt;5.我们和客户一起努力&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6达成目标客户很爽&#34;&gt;6.达成目标：客户很爽&lt;/h2&gt;&#xA;&lt;h2 id=&#34;7我们和客户一起回顾可以继续从1开始&#34;&gt;7.我们和客户一起回顾，可以继续从1开始&amp;hellip;&amp;hellip;.&lt;/h2&gt;</description>
-    </item>
-    <item>
-      <title>培训的一般流程</title>
-      <link>https://www.samrainhan.com/posts/2013-04-12-training-process/</link>
-      <pubDate>Fri, 12 Apr 2013 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2013-04-12-training-process/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://docs.google.com/file/d/0B1DrsqrLRzeIRVYzOUhWZGF6ZFk/edit?usp=sharing&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-确定学习需求&#34;&gt;1. 确定学习需求&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;开放性的问题&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;公司所有人&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;经理提出团队的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;上级提出对下级的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;下级提出对上级的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;对于同事和其他部门的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;2-确定培训目标&#34;&gt;2. 确定培训目标&lt;/h2&gt;&#xA;&lt;p&gt;从需求中总结出目标，并由大家来投票&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>周例会流程最佳实践</title>
-      <link>https://www.samrainhan.com/posts/2013-03-28-weekly-meeting-process-best-practices/</link>
-      <pubDate>Thu, 28 Mar 2013 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2013-03-28-weekly-meeting-process-best-practices/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://docs.google.com/file/d/0B1DrsqrLRzeIbFV6U3NBcndTWkE/edit?usp=sharing&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1会议主持通报上周会决议并由各团队leader回复决议完成情况&#34;&gt;1.会议主持:通报上周会决议，并由各团队leader回复决议完成情况&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2各团队leader上周问题及解决方案下周目标&#34;&gt;2.各团队leader：上周问题及解决方案/下周目标&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3会议主持本周superstar被吐漕达人&#34;&gt;3.会议主持:本周superstar（被吐漕达人）&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4伊人伊句&#34;&gt;4.伊人伊句&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;分享&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;问题&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;建议&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;其他&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;5会议住持选出本周问题no1推选出谁来解决它添加到下周目标&#34;&gt;5.会议住持:选出本周问题No1，推选出谁来解决它，添加到下周目标&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6会议主持总结本周会的决议并通报大家&#34;&gt;6.会议主持:总结本周会的决议，并通报大家&lt;/h2&gt;&#xA;&lt;h2 id=&#34;其他&#34;&gt;其他&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;除会议主持和记录员，所有人站立&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在通报本周工作时，会议住持必须将上周决议显示在投影机等大屏幕设备上给所有人看&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;记录员必须将本次会议纪要显示在投影机等大屏幕设备上给所有人看&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>流程 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E6%B5%81%E7%A8%8B/</link>
+		<description>Recent content in 流程 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 18 Dec 2024 07:33:15 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E6%B5%81%E7%A8%8B/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>非端项目简易流程</title>
+				<link>https://www.samrainhan.com/posts/2024-12-18-simple-process-for-non-terminal-projects/</link>
+				<pubDate>Wed, 18 Dec 2024 07:33:15 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-12-18-simple-process-for-non-terminal-projects/</guid>
+				<description>&lt;p&gt;生成的图片在此： &lt;a href=&#34;https://kdocs.cn/l/cvxr13rl89eh&#34;&gt;https://kdocs.cn/l/cvxr13rl89eh&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;D2的代码在此：&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;title: &amp;#34;非端项目简易流程&amp;#34;&#xA;sales_opportunity: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;销售获得商机&amp;#34;&#xA;}&#xA;sales_communication: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;销售独立和客户交流&amp;#34;&#xA;}&#xA;opportunity_valid: {&#xA;  shape: diamond&#xA;  label: &amp;#34;商机是否靠谱?&amp;#34;&#xA;}&#xA;reject_customer: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;回绝客户&amp;#34;&#xA;}&#xA;end: {&#xA;  shape: circle&#xA;  label: &amp;#34;结束&amp;#34;&#xA;}&#xA;standard_product_satisfy: {&#xA;  shape: diamond&#xA;  label: &amp;#34;标品是否满足客户需求&amp;#34;&#xA;}&#xA;follow_opportunity: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;继续跟进商机&amp;#34;&#xA;}&#xA;collect_requirements: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;售前整理客户需求&amp;#34;&#xA;}&#xA;confirm_requirements: {&#xA;  shape: diamond&#xA;  label: &amp;#34;客户是否确认需求&amp;#34;&#xA;}&#xA;evaluate_workload: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;评估定开工作量和计划&amp;#34;&#xA;}&#xA;project_approval: {&#xA;  shape: diamond&#xA;  label: &amp;#34;立项审批是否通过&amp;#34;&#xA;}&#xA;bidding: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;招投标&amp;#34;&#xA;}&#xA;sign_contract: {&#xA;  shape: diamond&#xA;  label: &amp;#34;是否签约&amp;#34;&#xA;}&#xA;production: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;投产&amp;#34;&#xA;}&#xA;promotion: {&#xA;  shape: rectangle&#xA;  label: &amp;#34;推广&amp;#34;&#xA;}&#xA;&#xA;sales_opportunity -&amp;gt; sales_communication&#xA;sales_communication -&amp;gt; opportunity_valid&#xA;opportunity_valid -&amp;gt; reject_customer: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;reject_customer -&amp;gt; end&#xA;opportunity_valid -&amp;gt; standard_product_satisfy: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;standard_product_satisfy -&amp;gt; follow_opportunity: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;standard_product_satisfy -&amp;gt; collect_requirements: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;collect_requirements -&amp;gt; confirm_requirements&#xA;confirm_requirements -&amp;gt; evaluate_workload: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;confirm_requirements -&amp;gt; collect_requirements: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;evaluate_workload -&amp;gt; project_approval&#xA;project_approval -&amp;gt; evaluate_workload: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;project_approval -&amp;gt; follow_opportunity: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;follow_opportunity -&amp;gt; bidding&#xA;bidding -&amp;gt; sign_contract&#xA;sign_contract -&amp;gt; production: {&#xA;  label: &amp;#34;是&amp;#34;&#xA;}&#xA;sign_contract -&amp;gt; end: {&#xA;  label: &amp;#34;否&amp;#34;&#xA;}&#xA;production -&amp;gt; promotion&#xA;promotion -&amp;gt; end&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+			<item>
+				<title>申请和收回原厂人力资源流程</title>
+				<link>https://www.samrainhan.com/posts/2024-12-03-the-human-resources-process-for-applying-and-recalling-from-the-original-factory/</link>
+				<pubDate>Tue, 03 Dec 2024 10:13:36 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-12-03-the-human-resources-process-for-applying-and-recalling-from-the-original-factory/</guid>
+				<description>&lt;h2 id=&#34;1简单流程&#34;&gt;1.简单流程&lt;/h2&gt;&#xA;&lt;p&gt;开始》申请》评审》使用》检查》收回》回顾》结束&lt;/p&gt;&#xA;&lt;h2 id=&#34;2稍复杂流程&#34;&gt;2.稍复杂流程&lt;/h2&gt;&#xA;&lt;p&gt;业务部门申请》业务部门负责人审核》资源管理部门审查》评估》判断是否内部资源就能满足，不能满足则发送给其他部门征求意见（比如服务商管理组）》其他部门评估成本》资源管理部门汇总意见提交给更高领导审批》审批通过，资源管理部门协同采购部门筛选合适服务商》服务商提供方案、报价和人员资质等信息》资源管理部门协同业务部门审核信息》服务商派出人员》资源管理部门与服务商明确工作任务、汇报关系、绩效考核等，并通知接受人员，正式开展工作。》任务完成后，业务部门对表现进行全面评估并申请收回》资源管理部门审核》审核通过后通知服务商》工作交接，撤离项目》费用结算与反馈收集》结束。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Git@OSC 简单流程</title>
+				<link>https://www.samrainhan.com/posts/2015-06-18-simple-process-at-git@osc/</link>
+				<pubDate>Thu, 18 Jun 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2015-06-18-simple-process-at-git@osc/</guid>
+				<description>&lt;h2 id=&#34;私有项目流程&#34;&gt;私有项目流程&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B1.webp&#34; alt=&#34;1&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B2.webp&#34; alt=&#34;2&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B3.webp&#34; alt=&#34;3&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;公有项目流程&#34;&gt;公有项目流程&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B1.webp&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B2.webp&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B3.webp&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>制度变更流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-31-institutional-change-process/</link>
+				<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-31-institutional-change-process/</guid>
+				<description>&lt;p&gt;随着使用的深入和公司的发展，业务流程和制度也会更新。需要有相应的制度变更流程&lt;/p&gt;&#xA;&lt;p&gt;第一步，由制度修改人提交变更申请及变更草案到制度审核委员会邮箱&lt;/p&gt;&#xA;&lt;p&gt;第二步，由制度审核委员会邮箱转发给所有成员&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>员工待招聘名额确定流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-quota-to-be-determined-process/</link>
+				<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-quota-to-be-determined-process/</guid>
+				<description>&lt;p&gt;###根据既定计划或者部门预算&lt;/p&gt;&#xA;&lt;p&gt;在年初或者年中，根据公司的总体目标，部门编制年度/半年度计划及预算。计划包括时间点及完成的目标及考核标准，预算按照用途，可以分为一般工资、运营费用（含软硬件及网络服务费）、新产品开发费用。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>员工招聘流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-process/</link>
+				<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-31-staff-recruitment-process/</guid>
+				<description>&lt;p&gt;人事部收到审批通过的人员招聘要求（JD、薪酬标准、最晚到岗时间和招聘负责人等）&lt;/p&gt;&#xA;&lt;p&gt;第一步，人事部采用各种方法寻找符合要求的人员。当发现有适合人员，把相关简历发给招聘负责人，由其确认是否需要进一步接触；&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>员工换岗流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-31-employees-changing-of-the-guard-process/</link>
+				<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-31-employees-changing-of-the-guard-process/</guid>
+				<description>&lt;p&gt;第一步，人事部发出Offer给原部门负责人和用人单位负责人&lt;/p&gt;&#xA;&lt;p&gt;第二步，用人单位负责人和原部门负责人回复同意&lt;/p&gt;&#xA;&lt;p&gt;第三步，人事部发出正式offer给员工邮箱，同时抄送给原部门负责人和用人单位负责人。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>员工离职流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-31-employee-turnover-process/</link>
+				<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-31-employee-turnover-process/</guid>
+				<description>&lt;p&gt;第一步，员工发辞职报告邮件给部门负责人&lt;/p&gt;&#xA;&lt;p&gt;第二步，部门负责人回复同意后抄送给人事部专用邮箱&lt;/p&gt;&#xA;&lt;p&gt;第三步，该邮件经过人事部审核通过后，转发至IT部指定邮箱。&lt;/p&gt;&#xA;&lt;p&gt;第四步，IT管理员立刻回收电脑，并关闭该员工所有权限。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>新员工入职流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-31-checkin-process-for-new-employees/</link>
+				<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-31-checkin-process-for-new-employees/</guid>
+				<description>&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;人事部发出Offer给用人单位负责人&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;用人单位负责人回复同意&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;人事部发出正式offer给新员工个人邮箱，同时抄送给用人单位负责人。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;用人单位负责人发邮件给人事部专用邮箱，要求给新员工准备入职手续。邮件内容包括：人员的姓名、是否需要电脑、电脑配置。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;该邮件经过人事部审核通过后，转发至IT部指定邮箱（IT服务指定邮箱，该邮箱收到邮件后自动转发邮件到公司指定人员邮箱。转发邮箱由IT负责人负责修改。）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;收到邮件后，IT管理员为该用户开设帐号，并且负责安装电脑（条件成熟后，采用网络无人值守安装方式。这时只要让该用户自行安装即可）。然后将AD帐号和密码发送给新员工的部门负责人。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;由新员工部门负责人将AD帐号和密码告知新员工，并监督他/她修改密码。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>资源申请流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-31-resources-application-process/</link>
+				<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-31-resources-application-process/</guid>
+				<description>&lt;p&gt;第一步，员工发资源申请报告给部门负责人&lt;/p&gt;&#xA;&lt;p&gt;第二步，根据资源的多少和紧急程度，可能会提交到更高一级的人员来进行审批&lt;/p&gt;&#xA;&lt;p&gt;第三步，根据资源类型的不同来分，例如办公环境帐号、生产环境帐号、测试环境帐号，或者是电脑、其他IT设备等&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>税务局代开发票流程</title>
+				<link>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</link>
+				<pubDate>Thu, 24 Jul 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-07-24-revenue-and-invoicing-process/</guid>
+				<description>&lt;h1 id=&#34;准备材料清单&#34;&gt;准备材料清单&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;对方一般纳税人资格证复印件（对方为一般纳税人）&lt;/li&gt;&#xA;&lt;li&gt;双方合同&lt;/li&gt;&#xA;&lt;li&gt;印花税票，贴在合同上&lt;/li&gt;&#xA;&lt;li&gt;对方付款证明，如果未付款须写证明（确认开票金额和用途），并盖对方公章&lt;/li&gt;&#xA;&lt;li&gt;我公司的发票专用章、公章、开票员身份证原件&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h1 id=&#34;各种地理位置及注意事项&#34;&gt;各种地理位置及注意事项&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;税务所&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  日期要求：每个月最后四个工作日不对外工作&#xA;  时间要求：14:30前必须到，因为从15:00开始就不情愿开票了&#xA;  青浦区国税局第十三税务所&#xA;  地址：莲西公路4488弄100号近水秀路&#xA;  电话：39780940&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;农行&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  中国农业银行西岑支行&#xA;  地址：上海市青浦区金泽镇西岑社区西虹街365号&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;邮局&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;  西岑邮政支局&#xA;  地址：上海市青浦区西岑街397号&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>客户营销流程最佳实践</title>
+				<link>https://www.samrainhan.com/posts/2013-12-12-customer-marketing-process-best-practices/</link>
+				<pubDate>Thu, 12 Dec 2013 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2013-12-12-customer-marketing-process-best-practices/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://drive.google.com/file/d/0B1DrsqrLRzeISnNNNDJWaGN4NGM/edit?usp=sharing&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1研究客户也许就是你自己寻找他觉得不爽的地方&#34;&gt;1.研究客户（也许就是你自己），寻找他觉得不爽的地方&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2问客户想不想爽&#34;&gt;2.问客户想不想爽&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3客户说想&#34;&gt;3.客户说想&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4我们提时间计划预算和目标&#34;&gt;4.我们提时间计划、预算和目标&lt;/h2&gt;&#xA;&lt;h2 id=&#34;5我们和客户一起努力&#34;&gt;5.我们和客户一起努力&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6达成目标客户很爽&#34;&gt;6.达成目标：客户很爽&lt;/h2&gt;&#xA;&lt;h2 id=&#34;7我们和客户一起回顾可以继续从1开始&#34;&gt;7.我们和客户一起回顾，可以继续从1开始&amp;hellip;&amp;hellip;.&lt;/h2&gt;</description>
+			</item>
+			<item>
+				<title>培训的一般流程</title>
+				<link>https://www.samrainhan.com/posts/2013-04-12-training-process/</link>
+				<pubDate>Fri, 12 Apr 2013 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2013-04-12-training-process/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://docs.google.com/file/d/0B1DrsqrLRzeIRVYzOUhWZGF6ZFk/edit?usp=sharing&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1-确定学习需求&#34;&gt;1. 确定学习需求&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;开放性的问题&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;公司所有人&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;经理提出团队的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;上级提出对下级的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;下级提出对上级的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;对于同事和其他部门的需求&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;2-确定培训目标&#34;&gt;2. 确定培训目标&lt;/h2&gt;&#xA;&lt;p&gt;从需求中总结出目标，并由大家来投票&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>周例会流程最佳实践</title>
+				<link>https://www.samrainhan.com/posts/2013-03-28-weekly-meeting-process-best-practices/</link>
+				<pubDate>Thu, 28 Mar 2013 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2013-03-28-weekly-meeting-process-best-practices/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://docs.google.com/file/d/0B1DrsqrLRzeIbFV6U3NBcndTWkE/edit?usp=sharing&#34;&gt;思维导图文件下载&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1会议主持通报上周会决议并由各团队leader回复决议完成情况&#34;&gt;1.会议主持:通报上周会决议，并由各团队leader回复决议完成情况&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2各团队leader上周问题及解决方案下周目标&#34;&gt;2.各团队leader：上周问题及解决方案/下周目标&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3会议主持本周superstar被吐漕达人&#34;&gt;3.会议主持:本周superstar（被吐漕达人）&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4伊人伊句&#34;&gt;4.伊人伊句&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;分享&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;问题&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;建议&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;其他&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;5会议住持选出本周问题no1推选出谁来解决它添加到下周目标&#34;&gt;5.会议住持:选出本周问题No1，推选出谁来解决它，添加到下周目标&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6会议主持总结本周会的决议并通报大家&#34;&gt;6.会议主持:总结本周会的决议，并通报大家&lt;/h2&gt;&#xA;&lt;h2 id=&#34;其他&#34;&gt;其他&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;除会议主持和记录员，所有人站立&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;在通报本周工作时，会议住持必须将上周决议显示在投影机等大屏幕设备上给所有人看&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;记录员必须将本次会议纪要显示在投影机等大屏幕设备上给所有人看&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

@@ -7,15 +7,15 @@
 	<meta property="og:image" content=""/>
 	<link rel="alternate" type="application/rss+xml" href="https://www.samrainhan.com/index.xml" title="sam的小窝" />
 	<meta property="og:url" content="https://www.samrainhan.com/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="sam的小窝">
-  <meta property="og:description" content="学习 &amp; 生活">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="website">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="sam的小窝">
+	<meta property="og:description" content="学习 &amp; 生活">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="sam的小窝">
-  <meta name="twitter:description" content="学习 &amp; 生活">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="sam的小窝">
+	<meta name="twitter:description" content="学习 &amp; 生活">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -35,6 +35,7 @@
 	
 	
 		
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
 
 	<body>
@@ -62,6 +63,70 @@
 				<div class="site-description"></div>
 				
 				
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-06-24-puma-nginx-mariadb-redmine/">Puma&#43;Nginx&#43;Mariadb&#43;Redmine</a></h1>
+					<time>Jun 24, 2015</time>
+					<br><div class="description">
+	
+	<blockquote>
+<p>以下均在Ubuntu 1404.2 LTS 上运行过。
+redmine目录放在<code>/home/redmine</code>下。</p>
+</blockquote>
+<h2 id="1-ruby">1. Ruby</h2>
+<h3 id="install-基础库">install 基础库</h3>
+<pre tabindex="0"><code>sudo apt-get install git autoconf bison curl build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
+</code></pre><h3 id="install-rbenv">install rbenv</h3>
+<pre tabindex="0"><code>mkdir /home/redmine &amp;&amp; cd /home/redmine
+git clone git://github.com/sstephenson/rbenv.git ~/.rbenv
+git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+
+## 把rbenv加到shell的path中，然后重启shell
+echo &#39;export PATH=&#34;/home/redmine/.rbenv/bin:$PATH&#34;&#39; &gt;&gt; ~/.bashrc
+echo &#39;eval &#34;$(rbenv init -)&#34;&#39; &gt;&gt; ~/.bashrc
+exec $SHELL -l
+
+## 检查rbenv是否ok
+type rbenv
+</code></pre><h3 id="install-ruby">install Ruby</h3>
+<pre tabindex="0"><code>## 看当前能安装的ruby版本
+## 如果报没有install命令，可以查看下目录执行 .rbenv/plugins/ruby-build/install.sh安装
+rbenv install -l
+
+## 安装当前最新的稳定版本
+## 比如2015-1-4时是2.2.0,但是由于后面使用redmine时有些插件报错，所以降级到2.1.5。编译超级慢，下载源码时有时会因为GFW无法下载，我后来用了土方法，重新启动。
+rbenv install 2.1.5
+
+## 设置ruby全局版本为这个
+rbenv global 2.1.5
+</code></pre><h3 id="check-ruby">check Ruby</h3>
+<pre tabindex="0"><code>## 确认下当前ruby版本号是否和设置的全局版本一致
+ruby -v
+
+## 如果不一致，那么执行以下2行代码
+rbenv rehash
+rbenv global 2.1.5
+</code></pre><h2 id="2-mariadb">2. Mariadb</h2>
+<h3 id="基础库">基础库</h3>
+<p>安装过程中会要求输入MariaDB的root用户密码</p>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2015-06-24-puma-nginx-mariadb-redmine/">Read more ⟶</a>
+				</section>
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-06-23-social-media-operators/">社会化媒体运营</a></h1>
+					<time>Jun 23, 2015</time>
+					<br><div class="description">
+	
+	<h2 id="1选择平台">1、选择平台</h2>
+<h2 id="2确定内容方向和平台目标提供服务-or-提供内容">2、确定内容方向和平台目标（提供服务 OR 提供内容）</h2>
+<h2 id="3日复一日坚持发布优质内容-or-提供优质服务">3、日复一日坚持发布优质内容 OR 提供优质服务</h2>
+<h2 id="4在-3-的基础上洞察可推广的机会">4、在 3 的基础上，洞察可推广的机会</h2>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2015-06-23-social-media-operators/">Read more ⟶</a>
+				</section>
 				
 				<section class="list-item">
 					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-06-22-programming-specification/">各种编程规范</a></h1>
@@ -144,49 +209,6 @@
 					<a class="readmore" href="https://www.samrainhan.com/posts/2015-06-19-sample-config-of-grunt/">Read more ⟶</a>
 				</section>
 				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-06-18-simple-process-at-git@osc/">Git@OSC 简单流程</a></h1>
-					<time>Jun 18, 2015</time>
-					<br><div class="description">
-	
-	<h2 id="私有项目流程">私有项目流程</h2>
-<p><img src="http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B1.webp" alt="1"></p>
-<p><img src="http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B2.webp" alt="2"></p>
-<p><img src="http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E7%A7%81%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B3.webp" alt="3"></p>
-<h2 id="公有项目流程">公有项目流程</h2>
-<p><img src="http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B1.webp" alt=""></p>
-<p><img src="http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B2.webp" alt=""></p>
-<p><img src="http://77g45f.com1.z0.glb.clouddn.com/Git@OSC%E7%AE%80%E5%8D%95%E6%B5%81%E7%A8%8B-%E5%85%AC%E6%9C%89%E9%A1%B9%E7%9B%AE%E6%B5%81%E7%A8%8B3.webp" alt=""></p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2015-06-18-simple-process-at-git@osc/">Read more ⟶</a>
-				</section>
-				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2015-06-17-rope-skipping/">跳绳</a></h1>
-					<time>Jun 17, 2015</time>
-					<br><div class="description">
-	
-	<p>##热身</p>
-<ol>
-<li>先做一些徒手练习让肌肉兴奋起来，比如模仿跳绳的跳跃动作。（1分钟）</li>
-<li>伸拉小腿腓肠肌和跟腱，这两个部位最重要，因为整个跳绳过程中它们始终处于高度紧张状态。
-动作要领：两腿前后开立，后腿绷直脚跟紧贴地面，前腿向正前方弯曲，即常说的弓箭步。然后仰卧于垫子上，一条腿抬起伸直，用跳绳套住足弓，双手慢速用力将腿向躯干方向牵拉。每条腿做30秒。（2分钟）</li>
-<li>肩部运动：将跳绳对折，双手握住绳子两端将其拉直，两手之间距离略宽于肩。双手用力保持绳子紧绷，同时模仿皮划艇划桨动作。（1分钟）</li>
-<li>四肢运动：俯卧于垫子上，将跳绳套住右脚脚踝，右手握住跳绳两支手柄，慢速用力将小腿以膝关节为轴向臀部方向前拉，保持绳子的张力20秒。同样动作用左腿左手重复一遍。</li>
-<li>拉伸大腿肌腱：仰卧于垫子上，左膝弯曲，用跳绳绕过胫部阻止左腿的自然伸直，双手缓慢用力牵拉使小腿肚紧贴大腿背侧，保持20秒。右腿重复以上动作。</li>
-<li>拉伸背部肌肉及肌腱：站立向前屈体弯腰，膝关节保持放松，让肩膀和手臂自然下垂，保持放松，持续20秒。</li>
-<li>向外展体：将跳绳对折，双手握住两端将绳拉紧，宽度略宽于肩，手臂向上举过头顶。腰向身体一侧弯曲，保持10秒，然后向相反方向重复以上动作。</li>
-<li>扩胸运动：身体直立，尽量水平展开双臂。肩关节收紧，使肩胛骨尽量靠拢，保持20秒。</li>
-<li>全身运动：双手握绳，在身体两侧做横“8”字形摆绳动作。同时做屈膝下蹲和还原动作。动作协调后可以把下蹲改为跳跃。</li>
-<li>完整的跳绳：以一个个完整的跳绳动作作为进入常规练习的过渡。每一跳之间不必衔接得过紧。这样可以让你慢慢适应接下来的练习。（2分钟）</li>
-</ol>
-<p>##休息</p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2015-06-17-rope-skipping/">Read more ⟶</a>
-				</section>
-				
 				
 
 <ul class="pagination">
@@ -216,7 +238,7 @@
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

@@ -1,40 +1,45 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>协作 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E5%8D%8F%E4%BD%9C/</link>
-    <description>Recent content in 协作 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Fri, 15 Nov 2024 21:38:06 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E5%8D%8F%E4%BD%9C/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>使用WPS协作来制作我的GTD工具链</title>
-      <link>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</link>
-      <pubDate>Fri, 15 Nov 2024 21:38:06 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</guid>
-      <description>&lt;h1 id=&#34;使用协作来制作我的gtd工具链&#34;&gt;使用协作来制作我的&lt;a href=&#34;https://baike.baidu.com/item/GTD/7384910&#34;&gt;GTD&lt;/a&gt;工具链：&lt;/h1&gt;&#xA;&lt;h2 id=&#34;1-创建只有我一个人的群然后给它重命名一个好听的名字比如我的叫我的一个人舞台然后再设计一个群logo我是用文字框图里面就一个字我&#34;&gt;1 创建只有我一个人的群，然后给它重命名一个好听的名字（比如我的叫“我的一个人舞台”），然后再设计一个群Logo（我是用文字框图，里面就一个字“我”）。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2-每天在协作里有发给我的任务如果发现不能在2分钟内完成的那么就转发给这个群等待我有空的时候再回到这个群里寻找未完成的任务去做任务完成后就点击撤回&#34;&gt;2 每天在协作里有发给我的任务，如果发现不能在2分钟内完成的，那么就转发给这个群。等待我有空的时候再回到这个群里，寻找未完成的任务去做。任务完成后，就点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3-如果我有自己想要做的任务或者我有一些突然的感悟都可以直接发到这个群里等有空的时候完成任务或者把感悟换个地方发表然后点击撤回&#34;&gt;3 如果我有自己想要做的任务，或者我有一些突然的感悟，都可以直接发到这个群里，等有空的时候完成任务或者把感悟换个地方发表，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4-如果有什么文件或url内容还没来得及看都可以发给这个群等有空的时候去看然后点击撤回&#34;&gt;4 如果有什么文件或URL内容还没来得及看，都可以发给这个群，等有空的时候去看，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;5-微信上收到办公类文件比如docx-pdf-xlsx-pptx我一般都会选择用其他应用打开然后选择wps协作再选择我的群这样这个文件就收进来不会丢了&#34;&gt;5 微信上收到办公类文件（比如docx, pdf, xlsx, pptx），我一般都会选择“用其他应用打开”，然后选择【WPS协作】，再选择我的群。这样这个文件就收进来不会丢了。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6-在云文档上新建了一个团队文档并给它重命名为我的幕僚然后把我认为重要的文件都复制进去然后在团队文档的设置中打开开关ai服务-团队文档智能问答&#34;&gt;6 在云文档上新建了一个团队文档，并给它重命名为“我的幕僚”。然后把我认为重要的文件都复制进去。然后在团队文档的设置中，打开开关“AI服务-团队文档智能问答”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;7-在协作里点智慧助理点击按钮创建在界面上输入名称描述并用ai生成头像点击下一步在界面上知识这块上点击在弹出框里选中刚刚新建的团队文档然后点击按钮确定关闭弹出框最后点击右上角的按钮完成创建在弹出框中点击同时上架&#34;&gt;7 在协作里点“智慧助理”，点击按钮“创建”，在界面上输入名称、描述，并用AI生成头像，点击“下一步”，在界面上【知识】这块上点击“+”，在弹出框里选中刚刚新建的团队文档，然后点击按钮“确定”关闭弹出框，最后点击右上角的按钮“完成创建”。在弹出框中点击“同时上架”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;8-在协作里选中我自建的群点右上角弹出群设置在其中点击群机器人在弹出框中点击添加机器人然后在弹出框中选中刚刚创建和上架的机器人系统提示添加成功&#34;&gt;8 在协作里，选中我自建的群，点右上角“&amp;hellip;”，弹出群设置。在其中点击【群机器人】，在弹出框中点击“添加机器人”，然后在弹出框中选中刚刚创建和上架的机器人，系统提示添加成功。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;9-在协作里使用机器人来和它交流即可&#34;&gt;9 在协作里，使用“@机器人”来和它交流即可。&lt;/h2&gt;</description>
-    </item>
-    <item>
-      <title>企业办公协作平台的三国演义</title>
-      <link>https://www.samrainhan.com/posts/2023-08-29-the-romance-of-the-three-kingdoms-of-the-enterprise-office-collaboration-platform/</link>
-      <pubDate>Tue, 29 Aug 2023 10:13:02 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2023-08-29-the-romance-of-the-three-kingdoms-of-the-enterprise-office-collaboration-platform/</guid>
-      <description>&lt;p&gt;2022年10月，钉钉的活跃人数达到了1.6亿，企业微信和腾讯会议分别是9000万和8000万以上，飞书最少，为119万。截至2022年3月31日，钉钉上有2100万家企业和组织；截至2022年上半年，企微上的企业和组织数超1000万。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>2017 Gartner Magic Quadrant for Content Collaboration Platforms</title>
-      <link>https://www.samrainhan.com/posts/2018-06-02-2017-gartner-magic-quadrant-for-content-collaboration-platforms/</link>
-      <pubDate>Sat, 02 Jun 2018 11:30:50 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2018-06-02-2017-gartner-magic-quadrant-for-content-collaboration-platforms/</guid>
-      <description>&lt;p&gt;本文是翻译之：https://www.gartner.com/doc/reprints?id=1-47KHUO6&amp;amp;ct=170725&amp;amp;st=sb。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>怎么用开源中国的服务来进行协作和开发</title>
-      <link>https://www.samrainhan.com/posts/2015-02-05-how-to-use-oschina-net-services-to-collaborate-and-develop/</link>
-      <pubDate>Thu, 05 Feb 2015 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2015-02-05-how-to-use-oschina-net-services-to-collaborate-and-develop/</guid>
-      <description>&lt;h2 id=&#34;getting-start&#34;&gt;Getting Start&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;注册oschina用户(&lt;a href=&#34;https://www.oschina.net/home/reg&#34;&gt;戳这里&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;登录oschina.net&lt;/li&gt;&#xA;&lt;li&gt;注册git@osc用户(&lt;a href=&#34;https://git.oschina.net/signup&#34;&gt;戳这里&lt;/a&gt;)，请选择&lt;code&gt;使用oschina账号登录&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://samrain.qiniudn.com/%E4%BD%BF%E7%94%A8oschina%E8%B4%A6%E5%8F%B7%E7%99%BB%E5%BD%95.jpg&#34; alt=&#34;注册Git@OSC&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;4.会提示以下画面，点击&lt;code&gt;连接&lt;/code&gt;即可&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://samrain.qiniudn.com/%E8%BF%9E%E6%8E%A5.png&#34; alt=&#34;连接到oschina.net&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;如果你是管理员&#34;&gt;如果你是管理员&lt;/h2&gt;&#xA;&lt;h3 id=&#34;add-team&#34;&gt;add team&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;建立在线团队&#xA;(&lt;a href=&#34;http://team.oschina.net/&#34;&gt;戳这里&lt;/a&gt;)输入&lt;code&gt;团队名&lt;/code&gt;和&lt;code&gt;团队地址&lt;/code&gt;(团队人数上限为20人，团队地址是唯一的，BTW，已经被抢了很多好的名字了。)&lt;/li&gt;&#xA;&lt;li&gt;邀请成员&#xA;&lt;ul&gt;&#xA;&lt;li&gt;进入以下页面 (&lt;a href=&#34;http://team.oschina.net/Team%E5%90%8D%E7%A7%B0/teamset?catalog=member&#34;&gt;http://team.oschina.net/Team名称/teamset?catalog=member&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;复制邀请链接转发给小伙伴们，邀请他们加入。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;设置成员身份&#xA;&lt;ul&gt;&#xA;&lt;li&gt;当小伙伴们都加入后，还是进入刚才的页面 (&lt;a href=&#34;http://team.oschina.net/Team%E5%90%8D%E7%A7%B0/teamset?catalog=member&#34;&gt;http://team.oschina.net/Team名称/teamset?catalog=member&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;点击每个小伙伴的&lt;code&gt;身份设置&lt;/code&gt;，只有2个身份【管理员】和【普通成员】，一般都是设置普通成员。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;填写其他内容。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;此处略去500字。&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>协作 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E5%8D%8F%E4%BD%9C/</link>
+		<description>Recent content in 协作 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 15 Nov 2024 21:38:06 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E5%8D%8F%E4%BD%9C/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>使用WPS协作来制作我的GTD工具链</title>
+				<link>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</link>
+				<pubDate>Fri, 15 Nov 2024 21:38:06 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-11-15-use-woa-to-build-my-gtd-toolchain/</guid>
+				<description>&lt;h1 id=&#34;使用协作来制作我的gtd工具链&#34;&gt;使用协作来制作我的&lt;a href=&#34;https://baike.baidu.com/item/GTD/7384910&#34;&gt;GTD&lt;/a&gt;工具链：&lt;/h1&gt;&#xA;&lt;h2 id=&#34;1-创建只有我一个人的群然后给它重命名一个好听的名字比如我的叫我的一个人舞台然后再设计一个群logo我是用文字框图里面就一个字我&#34;&gt;1 创建只有我一个人的群，然后给它重命名一个好听的名字（比如我的叫“我的一个人舞台”），然后再设计一个群Logo（我是用文字框图，里面就一个字“我”）。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2-每天在协作里有发给我的任务如果发现不能在2分钟内完成的那么就转发给这个群等待我有空的时候再回到这个群里寻找未完成的任务去做任务完成后就点击撤回&#34;&gt;2 每天在协作里有发给我的任务，如果发现不能在2分钟内完成的，那么就转发给这个群。等待我有空的时候再回到这个群里，寻找未完成的任务去做。任务完成后，就点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;3-如果我有自己想要做的任务或者我有一些突然的感悟都可以直接发到这个群里等有空的时候完成任务或者把感悟换个地方发表然后点击撤回&#34;&gt;3 如果我有自己想要做的任务，或者我有一些突然的感悟，都可以直接发到这个群里，等有空的时候完成任务或者把感悟换个地方发表，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;4-如果有什么文件或url内容还没来得及看都可以发给这个群等有空的时候去看然后点击撤回&#34;&gt;4 如果有什么文件或URL内容还没来得及看，都可以发给这个群，等有空的时候去看，然后点击“撤回”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;5-微信上收到办公类文件比如docx-pdf-xlsx-pptx我一般都会选择用其他应用打开然后选择wps协作再选择我的群这样这个文件就收进来不会丢了&#34;&gt;5 微信上收到办公类文件（比如docx, pdf, xlsx, pptx），我一般都会选择“用其他应用打开”，然后选择【WPS协作】，再选择我的群。这样这个文件就收进来不会丢了。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;6-在云文档上新建了一个团队文档并给它重命名为我的幕僚然后把我认为重要的文件都复制进去然后在团队文档的设置中打开开关ai服务-团队文档智能问答&#34;&gt;6 在云文档上新建了一个团队文档，并给它重命名为“我的幕僚”。然后把我认为重要的文件都复制进去。然后在团队文档的设置中，打开开关“AI服务-团队文档智能问答”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;7-在协作里点智慧助理点击按钮创建在界面上输入名称描述并用ai生成头像点击下一步在界面上知识这块上点击在弹出框里选中刚刚新建的团队文档然后点击按钮确定关闭弹出框最后点击右上角的按钮完成创建在弹出框中点击同时上架&#34;&gt;7 在协作里点“智慧助理”，点击按钮“创建”，在界面上输入名称、描述，并用AI生成头像，点击“下一步”，在界面上【知识】这块上点击“+”，在弹出框里选中刚刚新建的团队文档，然后点击按钮“确定”关闭弹出框，最后点击右上角的按钮“完成创建”。在弹出框中点击“同时上架”。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;8-在协作里选中我自建的群点右上角弹出群设置在其中点击群机器人在弹出框中点击添加机器人然后在弹出框中选中刚刚创建和上架的机器人系统提示添加成功&#34;&gt;8 在协作里，选中我自建的群，点右上角“&amp;hellip;”，弹出群设置。在其中点击【群机器人】，在弹出框中点击“添加机器人”，然后在弹出框中选中刚刚创建和上架的机器人，系统提示添加成功。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;9-在协作里使用机器人来和它交流即可&#34;&gt;9 在协作里，使用“@机器人”来和它交流即可。&lt;/h2&gt;</description>
+			</item>
+			<item>
+				<title>企业办公协作平台的三国演义</title>
+				<link>https://www.samrainhan.com/posts/2023-08-29-the-romance-of-the-three-kingdoms-of-the-enterprise-office-collaboration-platform/</link>
+				<pubDate>Tue, 29 Aug 2023 10:13:02 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2023-08-29-the-romance-of-the-three-kingdoms-of-the-enterprise-office-collaboration-platform/</guid>
+				<description>&lt;p&gt;2022年10月，钉钉的活跃人数达到了1.6亿，企业微信和腾讯会议分别是9000万和8000万以上，飞书最少，为119万。截至2022年3月31日，钉钉上有2100万家企业和组织；截至2022年上半年，企微上的企业和组织数超1000万。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>2017 Gartner Magic Quadrant for Content Collaboration Platforms</title>
+				<link>https://www.samrainhan.com/posts/2018-06-02-2017-gartner-magic-quadrant-for-content-collaboration-platforms/</link>
+				<pubDate>Sat, 02 Jun 2018 11:30:50 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2018-06-02-2017-gartner-magic-quadrant-for-content-collaboration-platforms/</guid>
+				<description>&lt;p&gt;本文是翻译之：https://www.gartner.com/doc/reprints?id=1-47KHUO6&amp;amp;ct=170725&amp;amp;st=sb。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>怎么用开源中国的服务来进行协作和开发</title>
+				<link>https://www.samrainhan.com/posts/2015-02-05-how-to-use-oschina-net-services-to-collaborate-and-develop/</link>
+				<pubDate>Thu, 05 Feb 2015 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2015-02-05-how-to-use-oschina-net-services-to-collaborate-and-develop/</guid>
+				<description>&lt;h2 id=&#34;getting-start&#34;&gt;Getting Start&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;注册oschina用户(&lt;a href=&#34;https://www.oschina.net/home/reg&#34;&gt;戳这里&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;登录oschina.net&lt;/li&gt;&#xA;&lt;li&gt;注册git@osc用户(&lt;a href=&#34;https://git.oschina.net/signup&#34;&gt;戳这里&lt;/a&gt;)，请选择&lt;code&gt;使用oschina账号登录&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://samrain.qiniudn.com/%E4%BD%BF%E7%94%A8oschina%E8%B4%A6%E5%8F%B7%E7%99%BB%E5%BD%95.jpg&#34; alt=&#34;注册Git@OSC&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;4.会提示以下画面，点击&lt;code&gt;连接&lt;/code&gt;即可&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://samrain.qiniudn.com/%E8%BF%9E%E6%8E%A5.png&#34; alt=&#34;连接到oschina.net&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;如果你是管理员&#34;&gt;如果你是管理员&lt;/h2&gt;&#xA;&lt;h3 id=&#34;add-team&#34;&gt;add team&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;建立在线团队&#xA;(&lt;a href=&#34;http://team.oschina.net/&#34;&gt;戳这里&lt;/a&gt;)输入&lt;code&gt;团队名&lt;/code&gt;和&lt;code&gt;团队地址&lt;/code&gt;(团队人数上限为20人，团队地址是唯一的，BTW，已经被抢了很多好的名字了。)&lt;/li&gt;&#xA;&lt;li&gt;邀请成员&#xA;&lt;ul&gt;&#xA;&lt;li&gt;进入以下页面 (&lt;a href=&#34;http://team.oschina.net/Team%E5%90%8D%E7%A7%B0/teamset?catalog=member&#34;&gt;http://team.oschina.net/Team名称/teamset?catalog=member&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;复制邀请链接转发给小伙伴们，邀请他们加入。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;设置成员身份&#xA;&lt;ul&gt;&#xA;&lt;li&gt;当小伙伴们都加入后，还是进入刚才的页面 (&lt;a href=&#34;http://team.oschina.net/Team%E5%90%8D%E7%A7%B0/teamset?catalog=member&#34;&gt;http://team.oschina.net/Team名称/teamset?catalog=member&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;li&gt;点击每个小伙伴的&lt;code&gt;身份设置&lt;/code&gt;，只有2个身份【管理员】和【普通成员】，一般都是设置普通成员。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;填写其他内容。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;此处略去500字。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+	</channel>
 </rss>

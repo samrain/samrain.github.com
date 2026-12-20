@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>客户成功 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E5%AE%A2%E6%88%B7%E6%88%90%E5%8A%9F/</link>
-    <description>Recent content in 客户成功 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Tue, 12 Nov 2024 18:38:25 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E5%AE%A2%E6%88%B7%E6%88%90%E5%8A%9F/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>行业运营的畅想</title>
-      <link>https://www.samrainhan.com/posts/2024-11-12-the-vision-of-industry-operations/</link>
-      <pubDate>Tue, 12 Nov 2024 18:38:25 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-11-12-the-vision-of-industry-operations/</guid>
-      <description>&lt;p&gt;隔行如隔山，家家都有一本难念的经&lt;/p&gt;&#xA;&lt;p&gt;365行，行行出状元&lt;/p&gt;&#xA;&lt;p&gt;大的行业况且如此，再往细里分就更加不得了。&lt;/p&gt;&#xA;&lt;p&gt;客成是负责单子签下来之后的所有活儿，另外更重要的是推进续签和增采。那么肯定会有必选动作（不管什么客户都要干的，比如项目交付和推广促活），还会有自选动作（根据行业特点提供的服务，比如部委和金融客户在特殊时期需要重保），除此之外还有灵机一动随心发挥（根据每个客户的特点和当时当地当人的实际情况，给出的服务。比如在推广客户端的时候，听到客户抱怨从下属单位收集信息很麻烦，要做表发下去，然后收上来，先检查有没有填错，再合并。碰到不积极的还得不停的催。这时咱们就适时推荐客户试一下我们的智能表单，也许就产生了一个新的WPS粉，进而变成一个新订单也说不定）。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>客户成功助手</title>
-      <link>https://www.samrainhan.com/posts/2022-09-14-customer-success-assistant/</link>
-      <pubDate>Wed, 14 Sep 2022 08:46:07 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2022-09-14-customer-success-assistant/</guid>
-      <description>&lt;h1 id=&#34;客户成功助手以下简称客成助手&#34;&gt;客户成功助手（以下简称客成助手）&lt;/h1&gt;&#xA;&lt;h2 id=&#34;业务场景一&#34;&gt;业务场景一&lt;/h2&gt;&#xA;&lt;p&gt;用户提出问题给客户成功经理，客户成功经理将问题发送给客成助手，客成助手能返回问题的最适合答案。如果客户成功经理认为这个答案不适合，客成助手再返回可能适合的3个答案。客户成功经理判断那个最好，并确认。如果还是没有一个满意，那么客成助手返回相关的FAQ全文链接和对应研发人员的联系方式&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>客户成功 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E5%AE%A2%E6%88%B7%E6%88%90%E5%8A%9F/</link>
+		<description>Recent content in 客户成功 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 12 Nov 2024 18:38:25 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E5%AE%A2%E6%88%B7%E6%88%90%E5%8A%9F/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>行业运营的畅想</title>
+				<link>https://www.samrainhan.com/posts/2024-11-12-the-vision-of-industry-operations/</link>
+				<pubDate>Tue, 12 Nov 2024 18:38:25 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-11-12-the-vision-of-industry-operations/</guid>
+				<description>&lt;p&gt;隔行如隔山，家家都有一本难念的经&lt;/p&gt;&#xA;&lt;p&gt;365行，行行出状元&lt;/p&gt;&#xA;&lt;p&gt;大的行业况且如此，再往细里分就更加不得了。&lt;/p&gt;&#xA;&lt;p&gt;客成是负责单子签下来之后的所有活儿，另外更重要的是推进续签和增采。那么肯定会有必选动作（不管什么客户都要干的，比如项目交付和推广促活），还会有自选动作（根据行业特点提供的服务，比如部委和金融客户在特殊时期需要重保），除此之外还有灵机一动随心发挥（根据每个客户的特点和当时当地当人的实际情况，给出的服务。比如在推广客户端的时候，听到客户抱怨从下属单位收集信息很麻烦，要做表发下去，然后收上来，先检查有没有填错，再合并。碰到不积极的还得不停的催。这时咱们就适时推荐客户试一下我们的智能表单，也许就产生了一个新的WPS粉，进而变成一个新订单也说不定）。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>客户成功助手</title>
+				<link>https://www.samrainhan.com/posts/2022-09-14-customer-success-assistant/</link>
+				<pubDate>Wed, 14 Sep 2022 08:46:07 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2022-09-14-customer-success-assistant/</guid>
+				<description>&lt;h1 id=&#34;客户成功助手以下简称客成助手&#34;&gt;客户成功助手（以下简称客成助手）&lt;/h1&gt;&#xA;&lt;h2 id=&#34;业务场景一&#34;&gt;业务场景一&lt;/h2&gt;&#xA;&lt;p&gt;用户提出问题给客户成功经理，客户成功经理将问题发送给客成助手，客成助手能返回问题的最适合答案。如果客户成功经理认为这个答案不适合，客成助手再返回可能适合的3个答案。客户成功经理判断那个最好，并确认。如果还是没有一个满意，那么客成助手返回相关的FAQ全文链接和对应研发人员的联系方式&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

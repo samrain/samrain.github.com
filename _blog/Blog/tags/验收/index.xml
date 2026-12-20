@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>验收 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E9%AA%8C%E6%94%B6/</link>
-    <description>Recent content in 验收 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Mon, 29 Aug 2022 13:34:00 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E9%AA%8C%E6%94%B6/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>房屋验收表</title>
-      <link>https://www.samrainhan.com/posts/2022-08-29-house-acceptance-form/</link>
-      <pubDate>Mon, 29 Aug 2022 13:34:00 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2022-08-29-house-acceptance-form/</guid>
-      <description>&lt;h1 id=&#34;房屋验收表&#34;&gt;房屋验收表&lt;/h1&gt;&#xA;&lt;p&gt;精装或二手房验收&lt;/p&gt;&#xA;&lt;p&gt;详细表格如下: &lt;a href=&#34;https://kdocs.cn/l/csDR5BPMitX1&#34;&gt;https://kdocs.cn/l/csDR5BPMitX1&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>验收 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E9%AA%8C%E6%94%B6/</link>
+		<description>Recent content in 验收 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 29 Aug 2022 13:34:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E9%AA%8C%E6%94%B6/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>房屋验收表</title>
+				<link>https://www.samrainhan.com/posts/2022-08-29-house-acceptance-form/</link>
+				<pubDate>Mon, 29 Aug 2022 13:34:00 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2022-08-29-house-acceptance-form/</guid>
+				<description>&lt;h1 id=&#34;房屋验收表&#34;&gt;房屋验收表&lt;/h1&gt;&#xA;&lt;p&gt;精装或二手房验收&lt;/p&gt;&#xA;&lt;p&gt;详细表格如下: &lt;a href=&#34;https://kdocs.cn/l/csDR5BPMitX1&#34;&gt;https://kdocs.cn/l/csDR5BPMitX1&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

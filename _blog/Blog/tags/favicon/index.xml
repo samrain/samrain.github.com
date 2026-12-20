@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Favicon on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/favicon/</link>
-    <description>Recent content in Favicon on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Wed, 27 Apr 2016 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/favicon/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>favicon.ico</title>
-      <link>https://www.samrainhan.com/posts/2016-04-27-favicon-ico/</link>
-      <pubDate>Wed, 27 Apr 2016 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2016-04-27-favicon-ico/</guid>
-      <description>&lt;h2 id=&#34;默认放在服务器根目录下&#34;&gt;默认放在服务器根目录下&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;p&gt;如果要换位置，在服务器上可以设置；同时也可以在网页上设置，比如在head部分加入link，比如 `&amp;lt;link rel=&amp;ldquo;shortcut icon&amp;rdquo; href=&lt;a href=&#34;http://www.example.com/favicon.ico&#34;&gt;http://www.example.com/favicon.ico&lt;/a&gt;&amp;gt;`&lt;/p&gt;&#xA;&lt;h2 id=&#34;优化性能&#34;&gt;优化性能&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;配置favicon.ico的位置，保证能访问到&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Favicon on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/favicon/</link>
+		<description>Recent content in Favicon on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 27 Apr 2016 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/favicon/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>favicon.ico</title>
+				<link>https://www.samrainhan.com/posts/2016-04-27-favicon-ico/</link>
+				<pubDate>Wed, 27 Apr 2016 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2016-04-27-favicon-ico/</guid>
+				<description>&lt;h2 id=&#34;默认放在服务器根目录下&#34;&gt;默认放在服务器根目录下&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;p&gt;如果要换位置，在服务器上可以设置；同时也可以在网页上设置，比如在head部分加入link，比如 `&amp;lt;link rel=&amp;ldquo;shortcut icon&amp;rdquo; href=&lt;a href=&#34;http://www.example.com/favicon.ico&#34;&gt;http://www.example.com/favicon.ico&lt;/a&gt;&amp;gt;`&lt;/p&gt;&#xA;&lt;h2 id=&#34;优化性能&#34;&gt;优化性能&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;配置favicon.ico的位置，保证能访问到&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;设置Expire，缓存ico到客户端上，可以设置长一点时间。&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;通过&lt;!-- raw HTML omitted --&gt;更新缓存&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;保持图片小，一般选用16*16即可。&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

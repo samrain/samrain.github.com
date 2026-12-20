@@ -16,20 +16,20 @@ exports
 当前模块的导出对象，用于导出模块公有方法和属性。别的模块通过require函数使用当前模块时得到的就是当前模块的exports对象。" />
 	<meta property="og:image" content=""/>
 	<meta property="og:url" content="https://www.samrainhan.com/posts/2016-05-27-study-nodejs/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="学习node.js">
-  <meta property="og:description" content="每个模块都有require、exports、module三个预先定义好的变量可供使用。 require 加载和使用别的模块，传入一个模块名，返回一个模块导出对象。 模块名可使用相对路径（以./开头），或者是绝对路径（以/或C:之类的盘符开头）。 模块名中的.js扩展名可以省略。 exports 当前模块的导出对象，用于导出模块公有方法和属性。别的模块通过require函数使用当前模块时得到的就是当前模块的exports对象。">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2016-05-27T00:00:00+00:00">
-    <meta property="article:modified_time" content="2016-05-27T00:00:00+00:00">
-    <meta property="article:tag" content="Chrome">
-    <meta property="article:tag" content="Nodejs">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="学习node.js">
+	<meta property="og:description" content="每个模块都有require、exports、module三个预先定义好的变量可供使用。 require 加载和使用别的模块，传入一个模块名，返回一个模块导出对象。 模块名可使用相对路径（以./开头），或者是绝对路径（以/或C:之类的盘符开头）。 模块名中的.js扩展名可以省略。 exports 当前模块的导出对象，用于导出模块公有方法和属性。别的模块通过require函数使用当前模块时得到的就是当前模块的exports对象。">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2016-05-27T00:00:00+00:00">
+		<meta property="article:modified_time" content="2016-05-27T00:00:00+00:00">
+		<meta property="article:tag" content="Chrome">
+		<meta property="article:tag" content="Nodejs">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="学习node.js">
-  <meta name="twitter:description" content="每个模块都有require、exports、module三个预先定义好的变量可供使用。 require 加载和使用别的模块，传入一个模块名，返回一个模块导出对象。 模块名可使用相对路径（以./开头），或者是绝对路径（以/或C:之类的盘符开头）。 模块名中的.js扩展名可以省略。 exports 当前模块的导出对象，用于导出模块公有方法和属性。别的模块通过require函数使用当前模块时得到的就是当前模块的exports对象。">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="学习node.js">
+	<meta name="twitter:description" content="每个模块都有require、exports、module三个预先定义好的变量可供使用。 require 加载和使用别的模块，传入一个模块名，返回一个模块导出对象。 模块名可使用相对路径（以./开头），或者是绝对路径（以/或C:之类的盘符开头）。 模块名中的.js扩展名可以省略。 exports 当前模块的导出对象，用于导出模块公有方法和属性。别的模块通过require函数使用当前模块时得到的就是当前模块的exports对象。">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -181,7 +181,8 @@ main(process.argv.slice(2));
 </code></pre>
 <p>以上程序使用fs.readFileSync从源路径读取文件内容，并使用fs.writeFileSync将文件内容写入目标路径。</p>
 <blockquote>
-<p>process是一个全局变量，可通过process.argv获得命令行参数。由于 <code>argv[0]</code> 固定等于NodeJS执行程序的绝对路径， <code>argv[1]～ 固定等于主模块的绝对路径，因此第一个命令行参数从 ~argv[2]</code> 这个位置开始。</p></blockquote>
+<p>process是一个全局变量，可通过process.argv获得命令行参数。由于 <code>argv[0]</code> 固定等于NodeJS执行程序的绝对路径， <code>argv[1]～ 固定等于主模块的绝对路径，因此第一个命令行参数从 ~argv[2]</code> 这个位置开始。</p>
+</blockquote>
 <h2 id="大文件拷贝">大文件拷贝<!-- raw HTML omitted --><!-- raw HTML omitted --></h2>
 <p>上边的程序拷贝一些小文件没啥问题，但这种一次性把所有文件内容都读取到内存中后再一次性写入磁盘的方式不适合拷贝大文件，内存会爆仓。对于大文件，我们只能读一点写一点，直到完成拷贝。因此上边的程序需要改造如下。</p>
 <pre><code>var fs = require('fs');
@@ -223,12 +224,14 @@ NodeJS通过fs内置模块提供对文件的操作。fs模块提供的API基本�
 </ul>
 <p>其中常用的有fs.open、fs.read、fs.write、fs.close等等。</p>
 <blockquote>
-<p>fs模块的所有异步API都有对应的同步版本，用于无法使用异步操作时，或者同步操作更方便时的情况。同步API除了方法名的末尾多了一个Sync之外，异常对象与执行结果的传递方式也有相应变化。</p></blockquote>
+<p>fs模块的所有异步API都有对应的同步版本，用于无法使用异步操作时，或者同步操作更方便时的情况。同步API除了方法名的末尾多了一个Sync之外，异常对象与执行结果的传递方式也有相应变化。</p>
+</blockquote>
 <h2 id="path">Path<!-- raw HTML omitted --><!-- raw HTML omitted --></h2>
 <h3 id="pathnormalize">path.normalize<!-- raw HTML omitted --><!-- raw HTML omitted --></h3>
 <p>将传入的路径转换为标准路径</p>
 <blockquote>
-<p>注意： 标准化之后的路径里的斜杠在Windows系统下是\，而在Linux系统下是/。如果想保证任何系统下都使用/作为路径分隔符的话，需要用.replace(/\\/g, &lsquo;/&rsquo;)再替换一下标准路径。</p></blockquote>
+<p>注意： 标准化之后的路径里的斜杠在Windows系统下是\，而在Linux系统下是/。如果想保证任何系统下都使用/作为路径分隔符的话，需要用.replace(/\\/g, &lsquo;/&rsquo;)再替换一下标准路径。</p>
+</blockquote>
 <ol>
 <li>
 <p>path.join</p>
@@ -243,7 +246,8 @@ NodeJS通过fs内置模块提供对文件的操作。fs模块提供的API基本�
 <p>目录是一个树状结构，在遍历时一般使用深度优先+先序遍历算法。
 同步遍历和异步遍历</p>
 <blockquote>
-<p>陷阱： 使用递归算法编写的代码虽然简洁，但由于每递归一次就产生一次函数调用，在需要优先考虑性能时，需要把递归算法转换为循环算法，以减少函数调用次数。</p></blockquote>
+<p>陷阱： 使用递归算法编写的代码虽然简洁，但由于每递归一次就产生一次函数调用，在需要优先考虑性能时，需要把递归算法转换为循环算法，以减少函数调用次数。</p>
+</blockquote>
 <h1 id="文本编码">文本编码<!-- raw HTML omitted --><!-- raw HTML omitted --></h1>
 <p>我们常用的文本编码有UTF8和GBK两种，并且UTF8文件还可能带有BOM。在读取不同编码的文本文件时，需要将文件内容转换为JS使用的UTF8编码字符串后才能正常处理。</p>
 <h2 id="bom的移除">BOM的移除<!-- raw HTML omitted --><!-- raw HTML omitted --></h2>
@@ -319,7 +323,7 @@ https官方文档： <a href="http://nodejs.org/api/https.html">http://nodejs.or
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

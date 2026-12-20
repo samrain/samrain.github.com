@@ -7,15 +7,15 @@
 	<meta property="og:image" content=""/>
 	<link rel="alternate" type="application/rss+xml" href="https://www.samrainhan.com/index.xml" title="sam的小窝" />
 	<meta property="og:url" content="https://www.samrainhan.com/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="sam的小窝">
-  <meta property="og:description" content="学习 &amp; 生活">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="website">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="sam的小窝">
+	<meta property="og:description" content="学习 &amp; 生活">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="sam的小窝">
-  <meta name="twitter:description" content="学习 &amp; 生活">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="sam的小窝">
+	<meta name="twitter:description" content="学习 &amp; 生活">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -35,6 +35,7 @@
 	
 	
 		
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
 
 	<body>
@@ -62,6 +63,79 @@
 				<div class="site-description"></div>
 				
 				
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-11-update-stored-procedures/">更新SQLServer存储过程的脚本模版</a></h1>
+					<time>Sep 11, 2018</time>
+					<br><div class="description">
+	
+	<pre><code>    `/****** Object: StoredProcedure [dbo].[存储过程名] Script Date: 2018-08-31 11:09 ******/`
+
+    if exists (select top(1) id from sysobjects where id = object_id(N'存储过程名') and        OBJECTPROPERTY(id, N'IsProcedure') = 1)
+    DROP PROCEDURE [dbo].[存储过程名]
+    GO
+
+
+    SET ANSI_NULLS ON
+    GO
+
+
+    SET QUOTED_IDENTIFIER ON
+    GO
+
+    CREATE PROCEDURE [dbo].[存储过程名]
+</code></pre>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-11-update-stored-procedures/">Read more ⟶</a>
+				</section>
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-11-migrate-sqlserver-database/">如果用脚本迁移SQLServer数据库</a></h1>
+					<time>Sep 11, 2018</time>
+					<br><div class="description">
+	
+	<ul>
+<li>
+<p>迁移非系统数据库</p>
+<pre><code>  use master
+  go
+  sp_detach_db '非系统数据库'
+  go
+
+
+  use master
+  go
+  sp_attach_db '非系统数据库','C:\Sqldata\非系统数据库.mdf','C:\Sqldata\非系统数据库.ldf'
+  go
+
+  重启Sqlserver
+</code></pre>
+</li>
+<li>
+<p>迁移系统数据库</p>
+<pre><code>  use tempdb
+  go
+  sp_helpfile
+  go
+
+
+  use master
+  go
+  Alter database tempdb modify file (name = tempdev, filename = 'C:\Sqldata\tempdb.mdf')
+  go
+  Alter database tempdb modify file (name = templog, filename = 'C:\Sqldata\templog.ldf')
+  go
+
+
+  重启Sqlserver
+</code></pre>
+</li>
+</ul>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-11-migrate-sqlserver-database/">Read more ⟶</a>
+				</section>
 				
 				<section class="list-item">
 					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-11-switch-screen-between-black-and-white-and-color/">让您的屏幕在黑白和彩色之间自由切换</a></h1>
@@ -135,41 +209,6 @@
 					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-11-what-is-the-core-value-of-the-product-manager/">Read more ⟶</a>
 				</section>
 				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-10-surface-crash-self-help/">surface死机自救法</a></h1>
-					<time>Sep 10, 2018</time>
-					<br><div class="description">
-	
-	<p>一般导致Surface无法正常开机有以下的几点原因：</p>
-<ul>
-<li>Windows更新没有优化到最新版本</li>
-<li>不正常关机（电量完全耗尽在充电、强制关机等）</li>
-<li>系统性能问题等。</li>
-</ul>
-<p>注意：移除所有的外接设备（如：键盘、SD卡、USB设备等），只连接Surface的电源，确保LED小白灯是亮着的。</p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-10-surface-crash-self-help/">Read more ⟶</a>
-				</section>
-				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-10-start-or-stop-sites-by-powershell/">怎么在PowerShell中启停站点</a></h1>
-					<time>Sep 10, 2018</time>
-					<br><div class="description">
-	
-	<ul>
-<li>启动</li>
-</ul>
-<p><code>start-website -name &quot;&quot;</code></p>
-<ul>
-<li>停止</li>
-</ul>
-<p><code>stop-website -name &quot;&quot;</code></p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-10-start-or-stop-sites-by-powershell/">Read more ⟶</a>
-				</section>
-				
 				
 
 <ul class="pagination">
@@ -199,7 +238,7 @@
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

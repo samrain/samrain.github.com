@@ -7,15 +7,15 @@
 	<meta property="og:image" content=""/>
 	<link rel="alternate" type="application/rss+xml" href="https://www.samrainhan.com/index.xml" title="sam的小窝" />
 	<meta property="og:url" content="https://www.samrainhan.com/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="sam的小窝">
-  <meta property="og:description" content="学习 &amp; 生活">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="website">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="sam的小窝">
+	<meta property="og:description" content="学习 &amp; 生活">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="sam的小窝">
-  <meta name="twitter:description" content="学习 &amp; 生活">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="sam的小窝">
+	<meta name="twitter:description" content="学习 &amp; 生活">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -35,6 +35,7 @@
 	
 	
 		
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
 
 	<body>
@@ -62,6 +63,29 @@
 				<div class="site-description"></div>
 				
 				
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2019-06-08-rust-guide/">rust语言参考</a></h1>
+					<time>Jun 8, 2019</time>
+					<br><div class="description">
+	
+	<p><a href="https://doc.rust-lang.org/stable/rust-by-example/hello.html">https://doc.rust-lang.org/stable/rust-by-example/hello.html</a></p>
+<p><a href="https://kaisery.github.io/trpl-zh-cn/">https://kaisery.github.io/trpl-zh-cn/</a></p>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2019-06-08-rust-guide/">Read more ⟶</a>
+				</section>
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2019-04-26-c9-move-to-aws-c9/">Cloud9 Move to Aws C9</a></h1>
+					<time>Apr 26, 2019</time>
+					<br><div class="description">
+	
+	<p>hello world</p>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2019-04-26-c9-move-to-aws-c9/">Read more ⟶</a>
+				</section>
 				
 				<section class="list-item">
 					<h1 class="title"><a href="https://www.samrainhan.com/posts/2019-02-16-why-build-blog-with-cloud9/">2019 02 16 Why Build Blog With Cloud9</a></h1>
@@ -194,40 +218,6 @@ GO
 					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-add-2-files-to-tempdb-for-caching/">Read more ⟶</a>
 				</section>
 				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-12-look-for-sql-server-tables-without-a-clustered-index/">如何找到没有聚集索引的表</a></h1>
-					<time>Sep 12, 2018</time>
-					<br><div class="description">
-	
-	<p>sql如下：</p>
-<pre><code>SELECT TOP 1000 o.name, i.type_desc, o.type_desc, o.create_date
-FROM sys.indexes i
-INNER JOIN sys.objects o
-ON i.object_id = o.object_id
-WHERE o.type_desc = 'USER_TABLE'
-AND i.type_desc = 'HEAP'
-ORDER BY o.name
-GO
-</code></pre>
-<p>参考：</p>
-<p><a href="https://www.mssqltips.com/sqlservertip/2510/sql-server-tables-without-a-clustered-index/">https://www.mssqltips.com/sqlservertip/2510/sql-server-tables-without-a-clustered-index/</a></p>
-<p><a href="https://www.brentozar.com/blitz/heaps-tables-without-primary-key-clustered-index/">https://www.brentozar.com/blitz/heaps-tables-without-primary-key-clustered-index/</a></p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-look-for-sql-server-tables-without-a-clustered-index/">Read more ⟶</a>
-				</section>
-				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2018-09-12-the-continuous-delivery-maturity-model/">持续实施成熟度模型</a></h1>
-					<time>Sep 12, 2018</time>
-					<br><div class="description">
-	
-	<p><img src="https://dn-samrain.qbox.me/%E6%8C%81%E7%BB%AD%E5%AE%9E%E6%96%BD%E6%88%90%E7%86%9F%E5%BA%A6%E6%A8%A1%E5%9E%8B.jpg" alt="持续实施成熟度模型"></p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2018-09-12-the-continuous-delivery-maturity-model/">Read more ⟶</a>
-				</section>
-				
 				
 
 <ul class="pagination">
@@ -257,7 +247,7 @@ GO
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

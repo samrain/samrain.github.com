@@ -7,15 +7,15 @@
 	<meta property="og:image" content=""/>
 	<link rel="alternate" type="application/rss+xml" href="https://www.samrainhan.com/index.xml" title="sam的小窝" />
 	<meta property="og:url" content="https://www.samrainhan.com/">
-  <meta property="og:site_name" content="sam的小窝">
-  <meta property="og:title" content="sam的小窝">
-  <meta property="og:description" content="学习 &amp; 生活">
-  <meta property="og:locale" content="zh_cn">
-  <meta property="og:type" content="website">
+	<meta property="og:site_name" content="sam的小窝">
+	<meta property="og:title" content="sam的小窝">
+	<meta property="og:description" content="学习 &amp; 生活">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="website">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="sam的小窝">
-  <meta name="twitter:description" content="学习 &amp; 生活">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="sam的小窝">
+	<meta name="twitter:description" content="学习 &amp; 生活">
 <script src="https://www.samrainhan.com/js/feather.min.js"></script>
 	
 	
@@ -35,6 +35,7 @@
 	
 	
 		
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
 
 	<body>
@@ -62,6 +63,98 @@
 				<div class="site-description"></div>
 				
 				
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2012-11-27-simple-to-use-github/">Github简单使用</a></h1>
+					<time>Nov 27, 2012</time>
+					<br><div class="description">
+	
+	<p><a href="https://docs.google.com/open?id=0B1DrsqrLRzeILXhqWG1tZmVYT28">思维导图文件下载</a></p>
+<h1 id="注册github帐号"><a href="https://github.com/signup/free">注册Github帐号</a></h1>
+<h1 id="建立第一个项目"><a href="https://github.com/new">建立第一个项目</a></h1>
+<h1 id="配置本地计算机">配置本地计算机</h1>
+<ul>
+<li>
+<p>检查现有的ssh key</p>
+<pre><code>  cd ~/.ssh
+
+  如果显示“No such file or directory”,那么请执行第3步
+</code></pre>
+</li>
+<li>
+<p>备份和删除老key</p>
+<pre><code>  mkdir key_backup
+
+  cp id_rsa* key_backup
+
+  rm id_rsa*
+</code></pre>
+</li>
+<li>
+<p>生成新的SSH Key</p>
+<pre><code>  ssh-keygen -t rsa -C &quot;samrainhan@gmail.com&quot;
+
+  看见提示就回车
+
+  输入2遍加密串
+</code></pre>
+</li>
+<li>
+<p>复制文件id_rsa.pub中内容</p>
+</li>
+<li>
+<p>到<a href="https://github.com/settings/ssh">Github帐户设置</a>中粘帖到框“Key”中，然后点【Add key】</p>
+</li>
+<li>
+<p>测试SSH Key</p>
+<pre><code>  ssh -T git@github.com
+
+  如果看到以下情况输入“yes”
+
+  The authenticity of host 'github.com (207.97.227.239)' can't be established. RSA key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48. Are you sure you want to continue connecting (yes/no)?
+
+  如果有输入框要求输入密码,那么输入以上设置的加密串
+</code></pre>
+</li>
+<li>
+<p>设置帐户</p>
+<pre><code>  git config --global user.name &quot;Hanyu&quot;
+
+  git config --global user.email &quot;samrainhan@gmail.com&quot;
+</code></pre>
+</li>
+</ul>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2012-11-27-simple-to-use-github/">Read more ⟶</a>
+				</section>
+				
+				<section class="list-item">
+					<h1 class="title"><a href="https://www.samrainhan.com/posts/2012-11-22-markdown-grammar/">Markdown语法</a></h1>
+					<time>Nov 22, 2012</time>
+					<br><div class="description">
+	
+	<p><a href="https://docs.google.com/open?id=0B1DrsqrLRzeIMmhPN3Bvc0ZlZG8">思维导图文件下载</a></p>
+<h1 id="致谢">致谢</h1>
+<ul>
+<li>站在这位 <em><a href="http://markdown.tw/">巨人</a></em> 的肩膀上</li>
+</ul>
+<h1 id="直接使用html">直接使用HTML</h1>
+<ul>
+<li>
+<p>一般来说直接使用</p>
+</li>
+<li>
+<p>特殊：块标签必须在前后加上空白，例如：<code>div</code>,<code>table</code>,<code>pre</code>,<code>p</code></p>
+</li>
+<li>
+<p>注意：块标签中的MD语法无效，而段标签中有效，例如：<code>span</code>,<code>cite</code>,<code>del</code></p>
+</li>
+</ul>&hellip;
+	
+</div>
+					<a class="readmore" href="https://www.samrainhan.com/posts/2012-11-22-markdown-grammar/">Read more ⟶</a>
+				</section>
 				
 				<section class="list-item">
 					<h1 class="title"><a href="https://www.samrainhan.com/posts/2012-11-22-sublime-text2/">Sublime Text2简介</a></h1>
@@ -97,7 +190,116 @@
 <h1 id="插件">插件</h1>
 <ul>
 <li>
-<p>ZenCoding</p>&hellip;
+<p>ZenCoding</p>
+<pre><code>  Ctrl+Alt+Enter
+</code></pre>
+</li>
+<li>
+<p>jsFormat</p>
+<pre><code>  格式化js
+</code></pre>
+</li>
+<li>
+<p><a href="http://wbond.net/sublime_packages/sftp">sFtp</a></p>
+<pre><code>  通过sftp/ftp直接管理远程文件，或者同步本地文件/文件夹到服务器对应目录，可以选择保存本地文件时自动上传
+</code></pre>
+</li>
+<li>
+<p>DocBlockr</p>
+<pre><code>  在JS函数上方输入/**、回车，doc就生成好了，还可以按tab在各项移动
+</code></pre>
+</li>
+<li>
+<p>sublime-jslint</p>
+<pre><code>  打开一个js文件，control+j，即可输出jsLint检查的结果
+</code></pre>
+</li>
+<li>
+<p>Sublime CodeIntel</p>
+<pre><code>  代码自动提示
+</code></pre>
+</li>
+<li>
+<p>JsMinifier</p>
+<pre><code>  该插件基于Google Closure compiler，自动压缩js文件
+</code></pre>
+</li>
+<li>
+<p>Bracket Highlighter</p>
+<pre><code>  类似于代码匹配，可以匹配括号，引号等符号内的范围
+</code></pre>
+</li>
+<li>
+<p>GBK to UTF8</p>
+<pre><code>  将文件编码从GBK转黄成UTF8，快捷键Ctrl+Shift+C
+</code></pre>
+</li>
+<li>
+<p>Git</p>
+<pre><code>  基本上实现了git的所有功能
+</code></pre>
+</li>
+<li>
+<p>Clipboard History</p>
+<pre><code>  粘贴板历史记录，方便使用复制/剪切的内容。
+</code></pre>
+</li>
+<li>
+<p>Tortoise</p>
+<pre><code>  Windows-only plugin that provides key bindings and menu entries for TortoiseSVN, TortoiseGit and TortoiseHg.
+</code></pre>
+</li>
+<li>
+<p>Terminal</p>
+<pre><code>  Open a terminal at the current file, or the root of your project. Can be configured to use a custom terminal.
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/kemayo/sublime-text-2-clipboard-history">sublime-text-2-clipboard-history</a></p>
+<pre><code>  保存剪贴板历史，不包含多重选择
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/SublimeText/CTags">CTags</a></p>
+<pre><code>  working with tags generated by Exuberant CTags
+</code></pre>
+</li>
+<li>
+<p>GenerateUUID</p>
+<pre><code>  generate a UUID v4
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/titoBouzout/SideBarEnhancements">SideBarEnhancements</a></p>
+<pre><code>  边栏增强工具
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/stuartherbert/sublime-phpsnippets">sublime-phpsnippets</a></p>
+<pre><code>  更多的PHP代码片段
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/devtellect/sublime-twitter-bootstrap-snippets">sublime-twitter-bootstrap-snippets</a></p>
+<pre><code>  关于bootstrap的代码片段
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/erichard/SublimeCTagsPHP">SublimeCTagsPHP</a></p>
+<pre><code>  PHP专用的CTags插件
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/yangweijie/ThinkPHP-Snippets">ThinkPHP-Snippets</a></p>
+<pre><code>  ThinkPHP的代码片段
+</code></pre>
+</li>
+<li>
+<p><a href="https://github.com/oct8cat/sublime-phpdox">PhpDox</a></p>
+<pre><code>  通过快捷键从当前PHP代码中生成符合PHPDoc标准的注释
+</code></pre>
+</li>
+</ul>&hellip;
 	
 </div>
 					<a class="readmore" href="https://www.samrainhan.com/posts/2012-11-22-sublime-text2/">Read more ⟶</a>
@@ -124,7 +326,15 @@
 <h1 id="等额选举">等额选举</h1>
 <ul>
 <li>
-<p>每一位候选人都会获得＂一票＂赞成或不赞成</p>&hellip;
+<p>每一位候选人都会获得＂一票＂赞成或不赞成</p>
+</li>
+<li>
+<p>对于每一位候选人来说这是标准的＂一人一票＂</p>
+</li>
+<li>
+<p>＂一人一票＂目标不是多个候选人，而仅仅只有一位候选人，是针对每一位候选人投＂赞成＂或＂不赞成＂，而非对所有候选人仅仅投出一票</p>
+</li>
+</ul>&hellip;
 	
 </div>
 					<a class="readmore" href="https://www.samrainhan.com/posts/2012-11-19-whats-the-competitive-election/">Read more ⟶</a>
@@ -188,38 +398,6 @@ git submodule foreach git submodule update</p>&hellip;
 					<a class="readmore" href="https://www.samrainhan.com/posts/2012-08-16-how-to-become-vim-python-ide/">Read more ⟶</a>
 				</section>
 				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2010-04-01-what-the-cloud/">What&#39;s the Cloud(转)</a></h1>
-					<time>Apr 1, 2010</time>
-					<br><div class="description">
-	
-	<p>云计算擅长做什么呢？以下场景都是不错的利好方案：</p>
-<ul>
-<li>没有基础技术设施而又需要可伸缩性的创业公司。</li>
-<li>地理数据，政务信息之类的数据中心。</li>
-<li>桌面办公（邮件，浏览器，日历类应用）。</li>
-<li>游戏（拥有服务端和三维渲染的廉价终端的这类）。</li>
-<li>需要动态处理大容量数据的业务。</li>
-<li>具有大容量数据和低安全要求的应用。</li>
-</ul>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2010-04-01-what-the-cloud/">Read more ⟶</a>
-				</section>
-				
-				<section class="list-item">
-					<h1 class="title"><a href="https://www.samrainhan.com/posts/2010-03-24-what-the-epoll/">What&#39;s the EPOLL(转)</a></h1>
-					<time>Mar 24, 2010</time>
-					<br><div class="description">
-	
-	<p>传统的select以及poll的效率会因为 在线人数的线形递增而导致呈二次乃至三次方的下降.
-自从Linux提供了/dev/epoll的 设备以及后来2.6内核中对/dev/epoll设备的访问的封装（System Epoll）之后，这种现象得到了大大的缓解.
-总共不过4个 API：epoll_create, epoll_ctl, epoll_wait和close。</p>&hellip;
-	
-</div>
-					<a class="readmore" href="https://www.samrainhan.com/posts/2010-03-24-what-the-epoll/">Read more ⟶</a>
-				</section>
-				
 				
 
 <ul class="pagination">
@@ -249,7 +427,7 @@ git submodule foreach git submodule update</p>&hellip;
         ></a>
         <a class="border"></a></div>
     <div class="footer-info">
-        2025  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
+        2026  <a href="https://github.com/athul/archie">Archie Theme</a> | Built
         with <a href="https://gohugo.io">Hugo</a>
     </div>
 </footer>

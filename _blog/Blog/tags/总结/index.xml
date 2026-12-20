@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>总结 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E6%80%BB%E7%BB%93/</link>
-    <description>Recent content in 总结 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Sun, 24 Nov 2024 10:35:33 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E6%80%BB%E7%BB%93/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>怎么写周报</title>
-      <link>https://www.samrainhan.com/posts/2024-11-24-how-to-write-a-weekly-report/</link>
-      <pubDate>Sun, 24 Nov 2024 10:35:33 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-11-24-how-to-write-a-weekly-report/</guid>
-      <description>&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;周报不是流水账，是提高自己带小组同事工作成果和价值的复盘，是对一周的工作系统的思考到输出再到下一步工作规划的过程。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;周报不是简单的汇报工作，而是提供工作透明度。（什么叫工作透明度？就是让同事、领导了解你的工作情况，理解你的思考方式，这样他们就能更好地跟你协作。）&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>搬家经验总结</title>
-      <link>https://www.samrainhan.com/posts/2013-12-17-moving-experience/</link>
-      <pubDate>Tue, 17 Dec 2013 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2013-12-17-moving-experience/</guid>
-      <description>&lt;h1 id=&#34;发动群众&#34;&gt;发动群众&lt;/h1&gt;&#xA;&lt;p&gt;之前我做了很充分的准备，比如装修方案甚至按照实际尺寸用软件画出三维图，并研究出好几套座位和家具布置方案。但是真的到把东西搬到现场时，有同事立刻想到更好的主意，立刻改！效果比我的好多了。三人行必有我师啊！&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>总结 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E6%80%BB%E7%BB%93/</link>
+		<description>Recent content in 总结 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 24 Nov 2024 10:35:33 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E6%80%BB%E7%BB%93/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>怎么写周报</title>
+				<link>https://www.samrainhan.com/posts/2024-11-24-how-to-write-a-weekly-report/</link>
+				<pubDate>Sun, 24 Nov 2024 10:35:33 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-11-24-how-to-write-a-weekly-report/</guid>
+				<description>&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;周报不是流水账，是提高自己带小组同事工作成果和价值的复盘，是对一周的工作系统的思考到输出再到下一步工作规划的过程。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;周报不是简单的汇报工作，而是提供工作透明度。（什么叫工作透明度？就是让同事、领导了解你的工作情况，理解你的思考方式，这样他们就能更好地跟你协作。）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;写周报需要有对象感（用户意识）这一点真的很重要。我自己在写周报的时候会不停的考虑我说这一点内容对领导来说他能理解到的有效信息是什么？他更关心整个行业工作推进的重点是什么？哪些事情需要他周知，哪些需要他决策，哪些他协助推进。&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>搬家经验总结</title>
+				<link>https://www.samrainhan.com/posts/2013-12-17-moving-experience/</link>
+				<pubDate>Tue, 17 Dec 2013 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2013-12-17-moving-experience/</guid>
+				<description>&lt;h1 id=&#34;发动群众&#34;&gt;发动群众&lt;/h1&gt;&#xA;&lt;p&gt;之前我做了很充分的准备，比如装修方案甚至按照实际尺寸用软件画出三维图，并研究出好几套座位和家具布置方案。但是真的到把东西搬到现场时，有同事立刻想到更好的主意，立刻改！效果比我的好多了。三人行必有我师啊！&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

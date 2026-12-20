@@ -1,33 +1,38 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>销售 on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/%E9%94%80%E5%94%AE/</link>
-    <description>Recent content in 销售 on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Mon, 18 Nov 2024 15:56:58 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/%E9%94%80%E5%94%AE/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>合作伙伴工具</title>
-      <link>https://www.samrainhan.com/posts/2024-11-18-partner-tools/</link>
-      <pubDate>Mon, 18 Nov 2024 15:56:58 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2024-11-18-partner-tools/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;从受益人角度，来给出各种物料或工具。&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h1 id=&#34;1-服务台网站&#34;&gt;1. 服务台网站&lt;/h1&gt;&#xA;&lt;h1 id=&#34;2-单个文件&#34;&gt;2. 单个文件&lt;/h1&gt;&#xA;&lt;h1 id=&#34;3-独立应用app&#34;&gt;3. 独立应用App&lt;/h1&gt;&#xA;&lt;h2 id=&#34;31-伙伴营销工作台&#34;&gt;3.1 伙伴营销工作台&lt;/h2&gt;&#xA;&lt;p&gt;为广大合作伙伴打造的 集内容、工具、培训、展厅等丰富营销资源为一体的营销一 - 站式平台，从营销策划、执行到效果管理，为伙伴营销工作 开展提供全流程数字化支撑，实现营销闭环，共赢新机。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>收入模型</title>
-      <link>https://www.samrainhan.com/posts/2023-02-20-revenue-model/</link>
-      <pubDate>Mon, 20 Feb 2023 10:04:45 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2023-02-20-revenue-model/</guid>
-      <description>&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;新客收入&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;原厂销售&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;销售机会总量&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;销售数量&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;原厂销售数量@销售&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;代理商 @渠道&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;客户主动 @市场营销&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;人均销售机会数 @销售管理&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均销售胜率 @售前&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均销售规模&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;解决方案数量 @方案&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;产品功能数量 @产品&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>销售业绩统计</title>
-      <link>https://www.samrainhan.com/posts/2014-08-13-sales-statistics/</link>
-      <pubDate>Wed, 13 Aug 2014 00:00:00 +0000</pubDate>
-      <guid>https://www.samrainhan.com/posts/2014-08-13-sales-statistics/</guid>
-      <description>&lt;p&gt;##分为三个实体&lt;/p&gt;&#xA;&lt;h3 id=&#34;合同&#34;&gt;合同&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;甲方&lt;/li&gt;&#xA;&lt;li&gt;乙方&lt;/li&gt;&#xA;&lt;li&gt;总金额&lt;/li&gt;&#xA;&lt;li&gt;付款比例&lt;/li&gt;&#xA;&lt;li&gt;税点&lt;/li&gt;&#xA;&lt;li&gt;发票类型&lt;/li&gt;&#xA;&lt;li&gt;签订合同时间&lt;/li&gt;&#xA;&lt;li&gt;售出/采购&lt;/li&gt;&#xA;&lt;li&gt;合同内部编号&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;收付款&#34;&gt;收/付款&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;收/付&lt;/li&gt;&#xA;&lt;li&gt;时间&lt;/li&gt;&#xA;&lt;li&gt;付款人&lt;/li&gt;&#xA;&lt;li&gt;付款金额&lt;/li&gt;&#xA;&lt;li&gt;付款理由&lt;/li&gt;&#xA;&lt;li&gt;和那个合同对应&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;发票&#34;&gt;发票&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;名称&lt;/li&gt;&#xA;&lt;li&gt;开具方&lt;/li&gt;&#xA;&lt;li&gt;抬头&lt;/li&gt;&#xA;&lt;li&gt;内容&lt;/li&gt;&#xA;&lt;li&gt;金额&lt;/li&gt;&#xA;&lt;li&gt;代码&lt;/li&gt;&#xA;&lt;li&gt;号码&lt;/li&gt;&#xA;&lt;li&gt;开票时间&lt;/li&gt;&#xA;&lt;li&gt;发票类型&#xA;&lt;ul&gt;&#xA;&lt;li&gt;增值税专用发票（一般纳税人17%）&lt;/li&gt;&#xA;&lt;li&gt;增值税普通发票（小规模纳税人3%）&lt;/li&gt;&#xA;&lt;li&gt;普通发票（6%）&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;##每个月统计&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>销售 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E9%94%80%E5%94%AE/</link>
+		<description>Recent content in 销售 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 18 Nov 2024 15:56:58 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E9%94%80%E5%94%AE/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>合作伙伴工具</title>
+				<link>https://www.samrainhan.com/posts/2024-11-18-partner-tools/</link>
+				<pubDate>Mon, 18 Nov 2024 15:56:58 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2024-11-18-partner-tools/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;从受益人角度，来给出各种物料或工具。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h1 id=&#34;1-服务台网站&#34;&gt;1. 服务台网站&lt;/h1&gt;&#xA;&lt;h1 id=&#34;2-单个文件&#34;&gt;2. 单个文件&lt;/h1&gt;&#xA;&lt;h1 id=&#34;3-独立应用app&#34;&gt;3. 独立应用App&lt;/h1&gt;&#xA;&lt;h2 id=&#34;31-伙伴营销工作台&#34;&gt;3.1 伙伴营销工作台&lt;/h2&gt;&#xA;&lt;p&gt;为广大合作伙伴打造的 集内容、工具、培训、展厅等丰富营销资源为一体的营销一 - 站式平台，从营销策划、执行到效果管理，为伙伴营销工作 开展提供全流程数字化支撑，实现营销闭环，共赢新机。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>收入模型</title>
+				<link>https://www.samrainhan.com/posts/2023-02-20-revenue-model/</link>
+				<pubDate>Mon, 20 Feb 2023 10:04:45 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2023-02-20-revenue-model/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;新客收入&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;原厂销售&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;销售机会总量&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;销售数量&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;原厂销售数量@销售&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;代理商 @渠道&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;客户主动 @市场营销&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;人均销售机会数 @销售管理&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均销售胜率 @售前&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均销售规模&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;解决方案数量 @方案&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;产品功能数量 @产品&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;产品功能组合方案率&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;方案适配率 @方案&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;365/平均销售周期&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均客户评估时间&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均客户签约时间&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均我厂签约时间 @销售管理&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;代理商 @渠道&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;客户主动 @市场营销&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;生态收入 @生态&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;生态伙伴数量&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均生态签约价&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;平均生态签约率&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;老客续约增采&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;续约增采率 @客户成功 @服务商运营&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;老客户数量&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>销售业绩统计</title>
+				<link>https://www.samrainhan.com/posts/2014-08-13-sales-statistics/</link>
+				<pubDate>Wed, 13 Aug 2014 00:00:00 +0000</pubDate>
+				<guid>https://www.samrainhan.com/posts/2014-08-13-sales-statistics/</guid>
+				<description>&lt;p&gt;##分为三个实体&lt;/p&gt;&#xA;&lt;h3 id=&#34;合同&#34;&gt;合同&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;甲方&lt;/li&gt;&#xA;&lt;li&gt;乙方&lt;/li&gt;&#xA;&lt;li&gt;总金额&lt;/li&gt;&#xA;&lt;li&gt;付款比例&lt;/li&gt;&#xA;&lt;li&gt;税点&lt;/li&gt;&#xA;&lt;li&gt;发票类型&lt;/li&gt;&#xA;&lt;li&gt;签订合同时间&lt;/li&gt;&#xA;&lt;li&gt;售出/采购&lt;/li&gt;&#xA;&lt;li&gt;合同内部编号&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;收付款&#34;&gt;收/付款&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;收/付&lt;/li&gt;&#xA;&lt;li&gt;时间&lt;/li&gt;&#xA;&lt;li&gt;付款人&lt;/li&gt;&#xA;&lt;li&gt;付款金额&lt;/li&gt;&#xA;&lt;li&gt;付款理由&lt;/li&gt;&#xA;&lt;li&gt;和那个合同对应&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;发票&#34;&gt;发票&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;名称&lt;/li&gt;&#xA;&lt;li&gt;开具方&lt;/li&gt;&#xA;&lt;li&gt;抬头&lt;/li&gt;&#xA;&lt;li&gt;内容&lt;/li&gt;&#xA;&lt;li&gt;金额&lt;/li&gt;&#xA;&lt;li&gt;代码&lt;/li&gt;&#xA;&lt;li&gt;号码&lt;/li&gt;&#xA;&lt;li&gt;开票时间&lt;/li&gt;&#xA;&lt;li&gt;发票类型&#xA;&lt;ul&gt;&#xA;&lt;li&gt;增值税专用发票（一般纳税人17%）&lt;/li&gt;&#xA;&lt;li&gt;增值税普通发票（小规模纳税人3%）&lt;/li&gt;&#xA;&lt;li&gt;普通发票（6%）&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;##每个月统计&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

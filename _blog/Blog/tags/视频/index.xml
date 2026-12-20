@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>视频 on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/%E8%A7%86%E9%A2%91/</link>
+		<description>Recent content in 视频 on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 22:39:17 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/%E8%A7%86%E9%A2%91/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>录操作视频，到底用啥？</title>
+				<link>https://www.samrainhan.com/posts/2026-12-19-recording-how-to-videos/</link>
+				<pubDate>Sat, 19 Dec 2026 22:39:17 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2026-12-19-recording-how-to-videos/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;https://www.samrainhan.com/images/2026/12/recording-how-to-videos.webp&#34; alt=&#34;录操作视频，到底用啥？&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;选型建议（一句话版）:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;想让 AI 完全接管，追求“一句话出片” → 选 Pagecast（如果有 MCP 环境）或 Take5（接受一定的非确定性）。&lt;/li&gt;&#xA;&lt;li&gt;想零学习成本，自己操作一遍就出视频/手册 → 选 Mimik（最轻量，本地优先，多格式导出）。&lt;/li&gt;&#xA;&lt;li&gt;不排斥配置文件，但想要更现代的效果和零环境搭建 → 选 webreel（Vercel 出品，光标动画、HUD、自动装环境）。&lt;/li&gt;&#xA;&lt;li&gt;希望工具帮你“想”出演示场景，而不是你手动罗列步骤 → 选 auto-video-generator（页面分析 + 场景生成 + TTS 旁白）。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;一个实用的组合策略：如果你愿意稍微投入一点搭建成本，Mimik 负责快速捕获操作流程（自动生成带截图的步骤记录），然后用 Take5 或 Pagecast 基于这些步骤或场景描述生成 polished 的视频，可以在“自动化程度”和“成品质量”之间取得很好的平衡。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

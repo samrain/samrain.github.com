@@ -1,19 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>IT on sam的小窝</title>
-    <link>https://www.samrainhan.com/tags/it/</link>
-    <description>Recent content in IT on sam的小窝</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Mon, 12 Sep 2022 17:30:07 +0800</lastBuildDate>
-    <atom:link href="https://www.samrainhan.com/tags/it/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>IT服务的价值</title>
-      <link>https://www.samrainhan.com/posts/2022-09-12-the-value-of-it-services/</link>
-      <pubDate>Mon, 12 Sep 2022 17:30:07 +0800</pubDate>
-      <guid>https://www.samrainhan.com/posts/2022-09-12-the-value-of-it-services/</guid>
-      <description>&lt;h1 id=&#34;it服务的价值&#34;&gt;IT服务的价值&lt;/h1&gt;&#xA;&lt;h2 id=&#34;1-外部质量服务是真正用户可见可感知的而内部质量服务是对外部质量服务的保障-通常称为qualty-assurance&#34;&gt;1. 外部质量服务是真正用户可见可感知的，而内部质量服务是对外部质量服务的保障， 通常称为Qualty Assurance。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2-服务质量是内建的buid-in-quality但最终是需要由外部服务质量来体现如果因为对内部服务质量的过程保障影响了对外部服务质量的结果诉求两者产生了冲突就是本末倒置了&#34;&gt;2. 服务质量是内建的(Buid In Quality)，但最终是需要由外部服务质量来体现。如果因为对内部服务质量的过程保障，影响了对外部服务质量的结果诉求，两者产生了冲突就是本末倒置了。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;内部服务流程&#34;&gt;内部服务流程&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;配置管理&lt;/li&gt;&#xA;&lt;li&gt;变更管理&lt;/li&gt;&#xA;&lt;li&gt;事件管理&lt;/li&gt;&#xA;&lt;li&gt;服务请求管理&lt;/li&gt;&#xA;&lt;li&gt;问题管理&lt;/li&gt;&#xA;&lt;li&gt;发布及部署管理&lt;/li&gt;&#xA;&lt;li&gt;业务关系管理&lt;/li&gt;&#xA;&lt;li&gt;供方管理&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;外部服务流程&#34;&gt;外部服务流程&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;服务级别管理&lt;/li&gt;&#xA;&lt;li&gt;服务目录管理&lt;/li&gt;&#xA;&lt;li&gt;连续性管理&lt;/li&gt;&#xA;&lt;li&gt;可用性管理&lt;/li&gt;&#xA;&lt;li&gt;能力管理&lt;/li&gt;&#xA;&lt;li&gt;需求管理&lt;/li&gt;&#xA;&lt;li&gt;信息安全管理&lt;/li&gt;&#xA;&lt;li&gt;预算与核算&lt;/li&gt;&#xA;&lt;li&gt;服务报告&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>IT on sam的小窝</title>
+		<link>https://www.samrainhan.com/tags/it/</link>
+		<description>Recent content in IT on sam的小窝</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 11 Jun 2025 17:50:16 +0800</lastBuildDate>
+		
+			<atom:link href="https://www.samrainhan.com/tags/it/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>调研提纲（金融行业IT主管）</title>
+				<link>https://www.samrainhan.com/posts/2025-06-11-research-outline-it-directors-in-the-financial-industry/</link>
+				<pubDate>Wed, 11 Jun 2025 17:50:16 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2025-06-11-research-outline-it-directors-in-the-financial-industry/</guid>
+				<description>&lt;h2 id=&#34;客户背景&#34;&gt;客户背景&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;可以介绍一下您目前的工作内容吗？&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;个人/团队最核心的工作是什么？工作目标是什么？工作流程是怎样的？&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;一般通过什么指标/形式来考核目标完成情况？由谁来考核？&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;可以介绍一下贵司当前的企业员工现状吗？&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;当前有多少员工？（员工数量）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;分布在哪些业务线？具体分布情况如何？&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;分布在哪些地域？具体分布情况如何？&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;现在企业内信息建设现状如何？主要有哪些信息系统？&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;分别是用来做什么的？业务系统有哪些？办公系统有哪些？&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;哪些系统是比较重要的，用户的使用频率如何？（如果系统不行，会怎样影响到什么人什么业务）&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;有哪些系统涉及到文档操作？比如需要在线预览、编辑、导入、下载等。目前系统支持协同编辑吗？&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;这些系统有没有什么是不方便使用、体验较差的？相关用户反馈多吗？&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;这些系统最近有什么新的规划吗？升级、更换之类的&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>IT服务的价值</title>
+				<link>https://www.samrainhan.com/posts/2022-09-12-the-value-of-it-services/</link>
+				<pubDate>Mon, 12 Sep 2022 17:30:07 +0800</pubDate>
+				<guid>https://www.samrainhan.com/posts/2022-09-12-the-value-of-it-services/</guid>
+				<description>&lt;h1 id=&#34;it服务的价值&#34;&gt;IT服务的价值&lt;/h1&gt;&#xA;&lt;h2 id=&#34;1-外部质量服务是真正用户可见可感知的而内部质量服务是对外部质量服务的保障-通常称为qualty-assurance&#34;&gt;1. 外部质量服务是真正用户可见可感知的，而内部质量服务是对外部质量服务的保障， 通常称为Qualty Assurance。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;2-服务质量是内建的buid-in-quality但最终是需要由外部服务质量来体现如果因为对内部服务质量的过程保障影响了对外部服务质量的结果诉求两者产生了冲突就是本末倒置了&#34;&gt;2. 服务质量是内建的(Buid In Quality)，但最终是需要由外部服务质量来体现。如果因为对内部服务质量的过程保障，影响了对外部服务质量的结果诉求，两者产生了冲突就是本末倒置了。&lt;/h2&gt;&#xA;&lt;h2 id=&#34;内部服务流程&#34;&gt;内部服务流程&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;配置管理&lt;/li&gt;&#xA;&lt;li&gt;变更管理&lt;/li&gt;&#xA;&lt;li&gt;事件管理&lt;/li&gt;&#xA;&lt;li&gt;服务请求管理&lt;/li&gt;&#xA;&lt;li&gt;问题管理&lt;/li&gt;&#xA;&lt;li&gt;发布及部署管理&lt;/li&gt;&#xA;&lt;li&gt;业务关系管理&lt;/li&gt;&#xA;&lt;li&gt;供方管理&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;外部服务流程&#34;&gt;外部服务流程&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;服务级别管理&lt;/li&gt;&#xA;&lt;li&gt;服务目录管理&lt;/li&gt;&#xA;&lt;li&gt;连续性管理&lt;/li&gt;&#xA;&lt;li&gt;可用性管理&lt;/li&gt;&#xA;&lt;li&gt;能力管理&lt;/li&gt;&#xA;&lt;li&gt;需求管理&lt;/li&gt;&#xA;&lt;li&gt;信息安全管理&lt;/li&gt;&#xA;&lt;li&gt;预算与核算&lt;/li&gt;&#xA;&lt;li&gt;服务报告&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>
