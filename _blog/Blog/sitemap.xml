@@ -2,20 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.samrainhan.com/tags/agent/</loc>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/tags/ai/</loc>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+  </url><url>
     <loc>https://www.samrainhan.com/categories/</loc>
-    <lastmod>2026-12-19T22:39:17+08:00</lastmod>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/posts/</loc>
-    <lastmod>2026-12-19T22:39:17+08:00</lastmod>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/</loc>
-    <lastmod>2026-12-19T22:39:17+08:00</lastmod>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/tags/</loc>
-    <lastmod>2026-12-19T22:39:17+08:00</lastmod>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/categories/work/</loc>
-    <lastmod>2026-12-19T22:39:17+08:00</lastmod>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/tags/%E5%8A%9E%E5%85%AC%E5%B9%B3%E5%8F%B0/</loc>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/posts/2026-12-20-what-customers-look-for-ai-office-platform/</loc>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
+  </url><url>
+    <loc>https://www.samrainhan.com/tags/%E9%87%87%E8%B4%AD/</loc>
+    <lastmod>2026-12-20T21:41:59+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/posts/2026-12-19-recording-how-to-videos/</loc>
     <lastmod>2026-12-19T22:39:17+08:00</lastmod>
@@ -130,9 +145,6 @@
   </url><url>
     <loc>https://www.samrainhan.com/tags/%E7%BB%99%E4%BA%88/</loc>
     <lastmod>2024-12-10T10:44:56+08:00</lastmod>
-  </url><url>
-    <loc>https://www.samrainhan.com/tags/ai/</loc>
-    <lastmod>2024-12-07T22:59:38+08:00</lastmod>
   </url><url>
     <loc>https://www.samrainhan.com/tags/im/</loc>
     <lastmod>2024-12-07T22:59:38+08:00</lastmod>
